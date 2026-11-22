@@ -163,13 +163,22 @@ export default function PatchesPage() {
         items={WHY_CHOOSE_ITEMS}
       />
 
-      <PricingTable title="Patch Digitizing Prices" />
+      <PricingTable
+        title="Patch Digitizing Prices"
+        compact={{
+          recommended: "Standard",
+          note: "Most patch files fit the Standard plan at $12.99 (up to 15,000 stitches), because a full-coverage patch with a satin border uses more stitches than a left chest logo. A small name patch under 5,000 stitches fits Basic.",
+        }}
+      />
 
       <FAQ items={PATCH_FAQS} schema={false} title="Patches - Frequently Asked Questions" subtitle="Everything you need to know before ordering patch digitizing services." />
 
       <RelatedServicesNav currentSlug="patches" />
 
-      <CTABanner />
+      <CTABanner
+        title="Send Your Patch Artwork for a Quote"
+        subtitle="Tell us the patch size, border type and backing, and we confirm the plan and price first."
+      />
     </>
   );
 }

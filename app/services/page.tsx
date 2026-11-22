@@ -410,7 +410,10 @@ export default function ServicesPage() {
         ]}
       />
 
-      <CTABanner />
+      <CTABanner
+        title="Not Sure Which Service You Need?"
+        subtitle="Send your artwork with the garment and size, and we tell you which service and plan fit."
+      />
     </>
   );
 }

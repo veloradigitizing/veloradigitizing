@@ -444,7 +444,13 @@ export default function PuffDigitizingPage() {
 
       {/* FAQs */}
       <ServiceOrderDetails kind="3d-puff" />
-      <PricingTable title="3D Puff Digitizing Prices" />
+      <PricingTable
+        title="3D Puff Digitizing Prices"
+        compact={{
+          recommended: "Rush",
+          note: "3D puff files are on the Rush plan at $19.99: unlimited stitches, unlimited revisions and 2 to 4 hour delivery, because foam files usually need a test sew-out and a density or end-cap adjustment. Flat-only logos without foam stay on Basic or Standard.",
+        }}
+      />
 
       <FAQ
         items={PUFF_FAQS}
@@ -456,7 +462,10 @@ export default function PuffDigitizingPage() {
       <RelatedServicesNav currentSlug="3d-puff-digitizing" />
 
       {/* CTA */}
-      <CTABanner />
+      <CTABanner
+        title="Send Your 3D Puff Design for a Quote"
+        subtitle="Mark which parts should be raised and tell us the foam thickness, and we plan the file around it."
+      />
     </>
   );
 }

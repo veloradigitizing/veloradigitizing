@@ -463,7 +463,13 @@ export default function AppliqueDigitizingPage() {
 
       {/* 8. Frequently Asked Questions */}
       <ServiceOrderDetails kind="applique" />
-      <PricingTable title="Applique Digitizing Prices" />
+      <PricingTable
+        title="Applique Digitizing Prices"
+        compact={{
+          recommended: "Standard",
+          note: "Most applique jobs, such as jersey numbers, varsity letters and large text, fit the Standard plan at $12.99 (up to 15,000 stitches). A small applique name under 5,000 stitches fits Basic, and a jacket-back applique over 15,000 stitches goes on Rush.",
+        }}
+      />
 
       <FAQ
         items={APPLIQUE_FAQS}
@@ -474,7 +480,10 @@ export default function AppliqueDigitizingPage() {
       <RelatedServicesNav currentSlug="applique-digitizing" />
 
       {/* 9. Get a Quote for Applique Digitizing (CTA) */}
-      <CTABanner />
+      <CTABanner
+        title="Send Your Applique Design for a Quote"
+        subtitle="Tell us the fabric, size and how you cut the pieces, and we confirm the plan before we start."
+      />
     </>
   );
 }

@@ -16,6 +16,8 @@ interface ServiceNavItem {
   icon: IconName;
   blogHref?: string;
   blogTitle?: string;
+  /** One line on what the linked guide covers, specific to this service. */
+  blogBlurb?: string;
 }
 
 const CORE_SERVICES: ServiceNavItem[] = [
@@ -27,6 +29,7 @@ const CORE_SERVICES: ServiceNavItem[] = [
     icon: "layers",
     blogHref: "/blog/3d-puff-embroidery-digitizing-guide",
     blogTitle: "Complete 3D Puff Digitizing Guide & Formulas",
+    blogBlurb: "Foam thickness, satin density, end caps and the fonts that puff cleanly.",
   },
   {
     slug: "cap-logo-digitizing",
@@ -36,6 +39,7 @@ const CORE_SERVICES: ServiceNavItem[] = [
     icon: "cap",
     blogHref: "/blog/cap-hat-logo-embroidery-digitizing-guide",
     blogTitle: "Cap & Hat Center-Out Digitizing Master Guide",
+    blogBlurb: "Hat logo sizes, center-out sequencing and how to handle the center seam.",
   },
   {
     slug: "applique-digitizing",
@@ -45,6 +49,7 @@ const CORE_SERVICES: ServiceNavItem[] = [
     icon: "scissors",
     blogHref: "/blog/applique-embroidery-digitizing-guide",
     blogTitle: "Appliqué Tack-Down & Cut Lines Guide",
+    blogBlurb: "Placement line, tackdown and satin border settings, step by step.",
   },
   {
     slug: "vector-art",
@@ -54,6 +59,7 @@ const CORE_SERVICES: ServiceNavItem[] = [
     icon: "pen-tool",
     blogHref: "/blog/vector-art-for-screen-printing-vs-embroidery",
     blogTitle: "Vector Art for Screen Printing vs Embroidery Guide",
+    blogBlurb: "How artwork prep differs for screen printing, DTF and embroidery.",
   },
   {
     slug: "patches",
@@ -63,6 +69,7 @@ const CORE_SERVICES: ServiceNavItem[] = [
     icon: "sticker",
     blogHref: "/blog/custom-patch-types-embroidered-woven-pvc-leather-chenille",
     blogTitle: "Custom Patch Types & Backings Master Guide",
+    blogBlurb: "Embroidered, woven, PVC and leather patches compared, with border types.",
   },
 ];
 
@@ -83,7 +90,7 @@ export default function RelatedServicesNav({ currentSlug }: RelatedServicesNavPr
                 {currentService.blogTitle}
               </h3>
               <p className="mt-1 text-xs text-navy-950/65">
-                Learn stitch densities, needle choices, and machine hooping rules for this technique.
+                {currentService.blogBlurb}
               </p>
             </div>
             <Link
@@ -100,11 +107,8 @@ export default function RelatedServicesNav({ currentSlug }: RelatedServicesNavPr
             Explore More Services
           </p>
           <h2 className="mt-2 font-serif text-2xl font-bold text-navy-950 sm:text-3xl">
-            More Professional Digitizing &amp; Artwork Services
+            Related Services
           </h2>
-          <p className="mx-auto mt-3 max-w-2xl text-sm text-navy-950/65">
-            Looking for something else? Velora Digitizing covers every stitch technique and format for high-production apparel businesses.
-          </p>
         </Reveal>
 
         <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">

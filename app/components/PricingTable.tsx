@@ -8,10 +8,64 @@ import { PRICING_PLANS, formatPrice } from "./pricing-data";
 export default function PricingTable({
   title = "Embroidery Digitizing Prices",
   subtitle = "Flat prices per design. Send your artwork and we confirm the plan and exact price before any work starts.",
+  compact,
 }: {
   title?: string;
   subtitle?: string;
+  /**
+   * Short, page-specific price summary for service pages. Avoids repeating the
+   * full plan cards (identical on every page) and says which plan fits this
+   * service. The full cards stay on /pricing.
+   */
+  compact?: { recommended: string; note: string };
 }) {
+  if (compact) {
+    return (
+      <section id="pricing" className="scroll-mt-24 bg-slate-50/70 py-14 lg:py-16">
+        <div className="mx-auto max-w-7xl px-5 lg:px-10">
+          <h2 className="font-serif text-2xl font-bold text-navy-950 sm:text-3xl">{title}</h2>
+          <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-navy-950/70">{compact.note}</p>
+          <ul className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
+            {PRICING_PLANS.map((plan) => {
+              const isRecommended = plan.name === compact.recommended;
+              return (
+                <li
+                  key={plan.name}
+                  className={`rounded-xl p-5 ${
+                    isRecommended
+                      ? "bg-navy-950 text-white"
+                      : "border border-navy-950/10 bg-white text-navy-950"
+                  }`}
+                >
+                  <p className="flex items-baseline justify-between gap-3">
+                    <span className="font-serif text-lg font-bold">{plan.name}</span>
+                    <span className="font-serif text-2xl font-bold">{formatPrice(plan.price)}</span>
+                  </p>
+                  <p className={`mt-2 text-sm ${isRecommended ? "text-white/75" : "text-navy-950/65"}`}>
+                    {plan.features.slice(0, 4).join(" · ")}
+                  </p>
+                  {isRecommended && (
+                    <p className="mt-3 text-[11px] font-bold uppercase tracking-wider text-white">
+                      Usual plan for this service
+                    </p>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+          <div className="mt-6 flex flex-wrap items-center gap-4 text-sm">
+            <Link href="/contact" className="vr-btn vr-btn-primary inline-flex rounded-md bg-brand-600 px-5 py-2.5 text-xs font-bold uppercase tracking-wide text-white hover:bg-brand-700">
+              Get a Free Quote
+            </Link>
+            <Link href="/pricing" className="font-semibold text-brand-700 underline underline-offset-4">
+              Compare all plans
+            </Link>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
   return (
     <section id="pricing" className="scroll-mt-24 bg-slate-50/70 py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-5 lg:px-10">

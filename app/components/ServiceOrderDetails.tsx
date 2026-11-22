@@ -12,6 +12,7 @@ const ORDER_DETAILS = {
       "Garment and fabric type, your embroidery machine's required file format, and the date you need the file.",
     ],
     checks: "Tell us about small lettering, fine outlines or gradients that must be preserved. We can discuss simplifying details before you approve the quote. A file sized for a jacket back should not simply be reduced for a cap or left chest.",
+    delivery: "You receive a stitch file in your machine's format, not a finished garment. Delivery time and revisions follow the plan: Basic 24 to 48 hours with 1 revision, Standard 12 to 24 hours with 3, and Rush 2 to 4 hours with unlimited revisions. If a sew-out needs adjusting, send a clear photo with the fabric, stabilizer and machine you used.",
   },
   "3d-puff": {
     title: "Before Ordering a 3D Puff Stitch File",
@@ -22,6 +23,7 @@ const ORDER_DETAILS = {
       "Include the required machine format, thread colours and deadline. Mention any flat embroidery that must sew before foam placement.",
     ],
     checks: "Fine text, narrow gaps and small outlines may need to stay flat or be simplified. Before a production run, check the foam-placement stop, end coverage and foam removal on a sample using the intended materials.",
+    delivery: "You receive one stitch file with a machine stop for foam placement: flat parts sew before the stop and the puff columns after it. If foam shows through or the letter ends stay open on your sample, send a close photo and the foam thickness you used, and we adjust density and end caps within the Rush plan's unlimited revisions.",
   },
   cap: {
     title: "What We Need for Your Cap Logo File",
@@ -32,6 +34,7 @@ const ORDER_DETAILS = {
       "Specify flat embroidery or a flat-and-puff combination, the required machine format, thread colours and deadline.",
     ],
     checks: "Small lettering and outlines crossing a centre seam need particular attention. Test the file on the same hat blank and frame intended for production, checking registration around the seam before stitching a batch.",
+    delivery: "You receive a cap-frame file in your machine's format, sequenced from the center outward for the hat style you named. If the first sew-out shows gaps or outlines that drift near the center seam or brim, send a close photo of the front panel and the cap brand, and we adjust the file within your plan's revisions.",
   },
   applique: {
     title: "Preparing an Applique Digitizing Order",
@@ -42,12 +45,14 @@ const ORDER_DETAILS = {
       "Include the applique material, preferred border finish, embroidery machine format and deadline.",
     ],
     checks: "Confirm the placement line, fabric-placement stops, tackdown and border order on a sample. Check that the border covers the cut edge using your actual fabric and cutting method before starting production.",
+    delivery: "You receive the stitch file with placement, tackdown and border steps separated by machine stops, plus a cutting template if you asked for one. If raw fabric edges show past the border on your sample, send a photo with the fabric name and how you trimmed it, and we adjust the border width or tackdown.",
   },
 } satisfies Record<ServiceKind, {
   title: string;
   intro: string;
   requirements: string[];
   checks: string;
+  delivery: string;
 }>;
 
 export default function ServiceOrderDetails({ kind }: { kind: ServiceKind }) {
@@ -69,17 +74,8 @@ export default function ServiceOrderDetails({ kind }: { kind: ServiceKind }) {
             <p className="mt-5 text-sm leading-relaxed text-navy-950/70">{details.checks}</p>
           </div>
           <div className="rounded-2xl border border-navy-950/10 bg-slate-50 p-6">
-            <h3 className="text-lg font-bold text-navy-950">Confirm the file, timing and revisions</h3>
-            <p className="mt-4 text-sm leading-relaxed text-navy-950/75">
-              Delivery is a digital embroidery file in the agreed machine format, not a finished garment.
-              Confirm the finished size, colour sequence and any additional cutting or artwork files in your quote.
-              An AI, SVG or PNG artwork file still needs digitizing before a machine can sew it.
-            </p>
-            <p className="mt-4 text-sm leading-relaxed text-navy-950/75">
-              Delivery time and included revisions depend on the selected plan. Check the pricing below and
-              confirm your deadline before ordering. If a sample needs adjustment, send a clear photo of the
-              sew-out with the fabric, stabilizer and machine details.
-            </p>
+            <h3 className="text-lg font-bold text-navy-950">What you receive</h3>
+            <p className="mt-4 text-sm leading-relaxed text-navy-950/75">{details.delivery}</p>
             <Link href="/contact" className="mt-6 inline-flex font-semibold text-brand-700 underline underline-offset-4">
               Send artwork for a quote
             </Link>

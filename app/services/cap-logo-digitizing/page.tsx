@@ -463,7 +463,13 @@ export default function CapDigitizingPage() {
 
       {/* FAQs */}
       <ServiceOrderDetails kind="cap" />
-      <PricingTable title="Cap Logo Digitizing Prices" />
+      <PricingTable
+        title="Cap Logo Digitizing Prices"
+        compact={{
+          recommended: "Basic",
+          note: "Most cap front logos sew under 5,000 stitches, so they fit the Basic plan at $6.99. A dense full-front design up to 15,000 stitches goes on Standard, and a cap with 3D puff lettering goes on Rush. We confirm the plan from your artwork before any work starts.",
+        }}
+      />
 
       <FAQ
         items={CAP_FAQS}
@@ -474,7 +480,10 @@ export default function CapDigitizingPage() {
       <RelatedServicesNav currentSlug="cap-logo-digitizing" />
 
       {/* CTA */}
-      <CTABanner />
+      <CTABanner
+        title="Send Your Cap Logo for a Quote"
+        subtitle="Tell us the hat style and logo size, and we confirm the plan and price before we start."
+      />
     </>
   );
 }
