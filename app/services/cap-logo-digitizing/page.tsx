@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Hero from "../../components/Hero";
 import PricingTable from "../../components/PricingTable";
+import ServiceDiagram from "../../components/ServiceDiagram";
 import ServiceOrderDetails from "../../components/ServiceOrderDetails";
 import servicesBg from "../../images/velora-embroidery-workstation.webp";
 import WhyChooseUs from "../../components/WhyChooseUs";
@@ -463,6 +464,7 @@ export default function CapDigitizingPage() {
 
       {/* FAQs */}
       <ServiceOrderDetails kind="cap" />
+      <ServiceDiagram kind="cap" />
       <PricingTable
         title="Cap Logo Digitizing Prices"
         compact={{

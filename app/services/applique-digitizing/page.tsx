@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Hero from "../../components/Hero";
 import PricingTable from "../../components/PricingTable";
+import ServiceDiagram from "../../components/ServiceDiagram";
 import ServiceOrderDetails from "../../components/ServiceOrderDetails";
 import servicesBg from "../../images/velora-embroidery-workstation.webp";
 import WhyChooseUs from "../../components/WhyChooseUs";
@@ -463,6 +464,7 @@ export default function AppliqueDigitizingPage() {
 
       {/* 8. Frequently Asked Questions */}
       <ServiceOrderDetails kind="applique" />
+      <ServiceDiagram kind="applique" />
       <PricingTable
         title="Applique Digitizing Prices"
         compact={{

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Hero from "../components/Hero";
 import PricingTable from "../components/PricingTable";
+import ServiceDiagram from "../components/ServiceDiagram";
 import patchesBg from "../images/velora-embroidery-showcase-2.webp";
 import WhyChooseUs from "../components/WhyChooseUs";
 import CTABanner from "../components/CTABanner";
@@ -163,6 +164,7 @@ export default function PatchesPage() {
         items={WHY_CHOOSE_ITEMS}
       />
 
+      <ServiceDiagram kind="patches" />
       <PricingTable
         title="Patch Digitizing Prices"
         compact={{

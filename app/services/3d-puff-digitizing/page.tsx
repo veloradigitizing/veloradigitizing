@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Hero from "../../components/Hero";
 import PricingTable from "../../components/PricingTable";
+import ServiceDiagram from "../../components/ServiceDiagram";
 import ServiceOrderDetails from "../../components/ServiceOrderDetails";
 import servicesBg from "../../images/velora-embroidery-workstation.webp";
 import WhyChooseUs from "../../components/WhyChooseUs";
@@ -444,6 +445,7 @@ export default function PuffDigitizingPage() {
 
       {/* FAQs */}
       <ServiceOrderDetails kind="3d-puff" />
+      <ServiceDiagram kind="3d-puff" />
       <PricingTable
         title="3D Puff Digitizing Prices"
         compact={{
