@@ -7,9 +7,23 @@ import { PATCH_PRICE } from "../../lib/patch-portfolio";
 import { FEATURED_PRODUCTS } from "./featured-products";
 import PortfolioCard from "../components/PortfolioCard";
 
+/** Breadcrumb for the /store page only. Product pages emit their own. */
+const storeBreadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.veloradigitizing.com" },
+    { "@type": "ListItem", position: 2, name: "Patch Samples", item: "https://www.veloradigitizing.com/store" },
+  ],
+};
+
 export default function StorePage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(storeBreadcrumbJsonLd).replace(/</g, "\\u003c") }}
+      />
       <Hero
         eyebrow="Our Latest Patch Work"
         titleLines={[{ text: "Custom Felt & Twill" }, { text: "Patch Samples", accent: true }]}

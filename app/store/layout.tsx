@@ -18,23 +18,8 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: "Custom Felt & Twill Patch Samples | Velora Digitizing", description, images: [PATCH_PORTFOLIO_ITEMS[0].image] },
 };
 
-const storeBreadcrumbJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.veloradigitizing.com" },
-    { "@type": "ListItem", position: 2, name: "Patch Samples", item: "https://www.veloradigitizing.com/store" },
-  ],
-};
-
+// The /store breadcrumb lives in page.tsx so it is not repeated on
+// /store/[slug] product pages, which emit their own BreadcrumbList.
 export default function StoreLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(storeBreadcrumbJsonLd).replace(/</g, "\\u003c") }}
-      />
-      {children}
-    </>
-  );
+  return children;
 }
