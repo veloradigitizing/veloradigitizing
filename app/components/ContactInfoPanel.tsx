@@ -1,4 +1,4 @@
-import { FaInstagram, FaLinkedinIn, FaPinterestP, FaWhatsapp, FaYoutube } from "react-icons/fa6";
+import { FaFacebookF, FaInstagram, FaLinkedinIn, FaPinterestP, FaTiktok, FaWhatsapp, FaXTwitter, FaYoutube } from "react-icons/fa6";
 import Icon, { IconName } from "./Icon";
 import { Reveal } from "./Reveal";
 
@@ -15,7 +15,7 @@ const SOCIAL_CHANNELS = [
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/veloradigitizing",
+    href: "https://www.instagram.com/veloraigitizing/",
     Icon: FaInstagram,
   },
   {
@@ -27,6 +27,20 @@ const SOCIAL_CHANNELS = [
     label: "YouTube",
     href: "https://www.youtube.com/@VeloraDigitizing",
     Icon: FaYoutube,
+  },  {
+    label: "Facebook",
+    href: "https://www.facebook.com/profile.php?id=61592534837575",
+    Icon: FaFacebookF,
+  },
+  {
+    label: "TikTok",
+    href: "https://www.tiktok.com/@velora.digitizing",
+    Icon: FaTiktok,
+  },
+  {
+    label: "X",
+    href: "https://x.com/burlinleo",
+    Icon: FaXTwitter,
   },
 ];
 

@@ -50,3 +50,6 @@ CLAUDE.md
 # temporary browser profiles created by SERP/visual review scripts
 .browser-serp-review/
 .browser-*/
+
+# Raw photos and trademark images kept out of the site and git
+image-review/

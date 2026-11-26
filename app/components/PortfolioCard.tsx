@@ -146,6 +146,90 @@ const ARCHIVED_PORTFOLIO_ITEMS: PortfolioItem[] = [
 
   // === CAP LOGO (from /images/cap-logo/) ===
   {
+    title: "Hay Poder en el Nombre de Jesus",
+    tag: "Script Lettering",
+    category: "cap-logo",
+    image: "/images/cap-logo/hay-poder-jesus-script-black-cap-embroidery.webp",
+  },
+  {
+    title: "Brahman Bull Patch Trucker",
+    tag: "Patch Cap",
+    category: "cap-logo",
+    image: "/images/cap-logo/brahman-bull-patch-trucker-cap-embroidery.webp",
+  },
+  {
+    title: "Yeshua Raised Script",
+    tag: "Raised Script",
+    category: "cap-logo",
+    image: "/images/cap-logo/yeshua-raised-script-turquoise-cap-embroidery.webp",
+  },
+  {
+    title: "HN Honduras Cap",
+    tag: "Flag & Monogram",
+    category: "cap-logo",
+    image: "/images/cap-logo/hn-honduras-flag-green-cap-embroidery.webp",
+  },
+  {
+    title: "Ranch Corral Horse Patch",
+    tag: "Patch Cap",
+    category: "cap-logo",
+    image: "/images/cap-logo/ranch-corral-horse-patch-trucker-cap.webp",
+  },
+  {
+    title: "Los Angeles Dandy Club",
+    tag: "Gothic Lettering",
+    category: "cap-logo",
+    image: "/images/cap-logo/los-angeles-dandy-club-gothic-lettering-cap.webp",
+  },
+  {
+    title: "Apprentice Script",
+    tag: "Script Lettering",
+    category: "cap-logo",
+    image: "/images/cap-logo/apprentice-script-black-cap-embroidery.webp",
+  },
+  {
+    title: "Jon Stan Japan",
+    tag: "Gothic Lettering",
+    category: "cap-logo",
+    image: "/images/cap-logo/jon-stan-japan-green-cap-embroidery.webp",
+  },
+  {
+    title: "Lion May Gold Script",
+    tag: "Raised Script",
+    category: "cap-logo",
+    image: "/images/cap-logo/lion-may-gold-script-maroon-cap-embroidery.webp",
+  },
+  {
+    title: "Rooster Wings Patch",
+    tag: "Patch Cap",
+    category: "cap-logo",
+    image: "/images/cap-logo/rooster-wings-patch-trucker-cap.webp",
+  },
+  {
+    title: "Tricolor Bull Logo",
+    tag: "Trucker Cap",
+    category: "cap-logo",
+    image: "/images/cap-logo/mexican-tricolor-bull-trucker-cap-embroidery.webp",
+  },
+  {
+    title: "Todo Lo Puedo en Cristo",
+    tag: "Circle Badge",
+    category: "cap-logo",
+    image: "/images/cap-logo/todo-lo-puedo-en-cristo-cap-embroidery.webp",
+  },
+  {
+    title: "Red Roses Gothic Script",
+    tag: "Script & Roses",
+    category: "cap-logo",
+    image: "/images/cap-logo/red-roses-gothic-script-black-cap-embroidery.webp",
+  },
+  {
+    title: "CON AM Crest",
+    tag: "Trucker Cap",
+    category: "cap-logo",
+    image: "/images/cap-logo/con-am-crest-brown-trucker-cap-embroidery.webp",
+  },
+  {
     title: "Cap Logo Design 02",
     tag: "Custom Logo",
     category: "cap-logo",

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import {
+  FaFacebookF,
   FaInstagram,
   FaLinkedinIn,
   FaEnvelope,
@@ -15,6 +16,11 @@ import Logo from "./Logo";
 
 const SOCIALS = [
   {
+    label: "Facebook",
+    href: "https://www.facebook.com/profile.php?id=61592534837575",
+    Icon: FaFacebookF,
+  },
+  {
     label: "LinkedIn",
     href: "https://www.linkedin.com/in/velora-digitizing-854396429",
     Icon: FaLinkedinIn,
@@ -26,7 +32,7 @@ const SOCIALS = [
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/veloradigitizing",
+    href: "https://www.instagram.com/veloraigitizing/",
     Icon: FaInstagram,
   },
   {
@@ -36,7 +42,7 @@ const SOCIALS = [
   },
   {
     label: "TikTok",
-    href: "https://www.tiktok.com/@muheeb.rehmani?_r=1&_t=ZS-9846QsaPrjY",
+    href: "https://www.tiktok.com/@velora.digitizing",
     Icon: FaTiktok,
   },
   { label: "X", href: "https://x.com/burlinleo", Icon: FaXTwitter },
