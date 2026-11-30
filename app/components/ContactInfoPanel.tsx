@@ -15,7 +15,7 @@ const SOCIAL_CHANNELS = [
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/veloraigitizing/",
+    href: "https://www.instagram.com/veloradigitizingofficial",
     Icon: FaInstagram,
   },
   {
@@ -27,7 +27,7 @@ const SOCIAL_CHANNELS = [
     label: "YouTube",
     href: "https://www.youtube.com/@VeloraDigitizing",
     Icon: FaYoutube,
-  },  {
+  }, {
     label: "Facebook",
     href: "https://www.facebook.com/profile.php?id=61592534837575",
     Icon: FaFacebookF,

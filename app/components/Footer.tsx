@@ -32,7 +32,7 @@ const SOCIALS = [
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/veloraigitizing/",
+    href: "https://www.instagram.com/veloradigitizingofficial",
     Icon: FaInstagram,
   },
   {
