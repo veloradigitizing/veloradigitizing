@@ -146,6 +146,96 @@ const ARCHIVED_PORTFOLIO_ITEMS: PortfolioItem[] = [
 
   // === CAP LOGO (from /images/cap-logo/) ===
   {
+    title: "Pecuaria Culture Farm",
+    tag: "Ranch Trucker & Side Mesh",
+    category: "cap-logo",
+    image: "/images/cap-logo/pecuaria-culture-farm-ranch-trucker-cap.webp",
+  },
+  {
+    title: "Jesus Fe Faith Portrait",
+    tag: "Portrait & Raised Script",
+    category: "cap-logo",
+    image: "/images/cap-logo/jesus-fe-faith-portrait-two-tone-trucker-cap.webp",
+  },
+  {
+    title: "The Break Palm Sea",
+    tag: "Crown-to-Brim Floral",
+    category: "cap-logo",
+    image: "/images/cap-logo/the-break-palm-sea-pink-hibiscus-floral-cap-embroidery.webp",
+  },
+  {
+    title: "Miami Flamingos Beach",
+    tag: "Scenic Multi-Color Fill",
+    category: "cap-logo",
+    image: "/images/cap-logo/miami-flamingos-palm-beach-scene-aqua-cap-embroidery.webp",
+  },
+  {
+    title: "Royal Blue Star S Emblem",
+    tag: "Multi-Color Emblem",
+    category: "cap-logo",
+    image: "/images/cap-logo/royal-blue-star-pattern-multicolor-s-emblem-cap.webp",
+  },
+  {
+    title: "Minnesota Twins Script",
+    tag: "3D Raised Script",
+    category: "cap-logo",
+    image: "/images/cap-logo/minnesota-twins-red-script-cream-cap-embroidery.webp",
+  },
+  {
+    title: "Black & White Flame Cap",
+    tag: "3D Puff & All-Over",
+    category: "cap-logo",
+    image: "/images/cap-logo/black-white-flame-nike-swoosh-cap-embroidery.webp",
+  },
+  {
+    title: "Atlanta Gold Script",
+    tag: "3D Raised Script",
+    category: "cap-logo",
+    image: "/images/cap-logo/atlanta-gold-script-white-outline-black-cap-embroidery.webp",
+  },
+  {
+    title: "Purple Maple Leaf Bird",
+    tag: "Multi-Layer Fill",
+    category: "cap-logo",
+    image: "/images/cap-logo/blue-jay-purple-maple-leaf-cream-cap-embroidery.webp",
+  },
+  {
+    title: "Boston Celtics 1946 Trucker",
+    tag: "Multi-Patch Cap",
+    category: "cap-logo",
+    image: "/images/cap-logo/boston-celtics-1946-green-trucker-cap-embroidery.webp",
+  },
+  {
+    title: "NY Green Gold Monogram",
+    tag: "3D Raised Outline",
+    category: "cap-logo",
+    image: "/images/cap-logo/ny-interlocked-green-gold-outline-cream-cap-embroidery.webp",
+  },
+  {
+    title: "Hockey Mask Duck Crest",
+    tag: "Sports Crest",
+    category: "cap-logo",
+    image: "/images/cap-logo/mighty-ducks-hockey-mask-black-cap-embroidery.webp",
+  },
+  {
+    title: "Cherry Blossom Sky Blue NY",
+    tag: "Floral & 3D Logo",
+    category: "cap-logo",
+    image: "/images/cap-logo/ny-cherry-blossom-branch-sky-blue-cap-embroidery.webp",
+  },
+  {
+    title: "Pastel Tricolor Monogram",
+    tag: "3D Puff Cap",
+    category: "cap-logo",
+    image: "/images/cap-logo/montreal-expos-pastel-pink-teal-blue-cap-embroidery.webp",
+  },
+  {
+    title: "Aqua Sunburst Dolphin",
+    tag: "Sports Mascot",
+    category: "cap-logo",
+    image: "/images/cap-logo/miami-dolphins-sunburst-aqua-navy-cap-embroidery.webp",
+  },
+  {
     title: "Hay Poder en el Nombre de Jesus",
     tag: "Script Lettering",
     category: "cap-logo",

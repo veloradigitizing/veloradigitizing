@@ -2,6 +2,14 @@ import Image from "next/image";
 
 /** Recent cap orders (real customer sew-outs). Captions stay descriptive; no invented specs. */
 const RECENT_CAP_ORDERS = [
+  { title: "Pecuaria Culture Farm", tag: "Ranch Trucker & Side Mesh", image: "/images/cap-logo/pecuaria-culture-farm-ranch-trucker-cap.webp" },
+  { title: "Jesus Fe Faith Portrait", tag: "Portrait & Raised Script", image: "/images/cap-logo/jesus-fe-faith-portrait-two-tone-trucker-cap.webp" },
+  { title: "The Break Palm Sea", tag: "Crown-to-Brim Floral", image: "/images/cap-logo/the-break-palm-sea-pink-hibiscus-floral-cap-embroidery.webp" },
+  { title: "Miami Flamingos Beach", tag: "Scenic Multi-Color Fill", image: "/images/cap-logo/miami-flamingos-palm-beach-scene-aqua-cap-embroidery.webp" },
+  { title: "Minnesota Twins Script", tag: "3D Raised Script", image: "/images/cap-logo/minnesota-twins-red-script-cream-cap-embroidery.webp" },
+  { title: "Cherry Blossom Sky Blue NY", tag: "Floral & 3D Logo", image: "/images/cap-logo/ny-cherry-blossom-branch-sky-blue-cap-embroidery.webp" },
+  { title: "Aqua Sunburst Dolphin", tag: "Sports Mascot", image: "/images/cap-logo/miami-dolphins-sunburst-aqua-navy-cap-embroidery.webp" },
+  { title: "Black & White Flame Cap", tag: "3D Puff & All-Over", image: "/images/cap-logo/black-white-flame-nike-swoosh-cap-embroidery.webp" },
   { title: "Hay Poder en el Nombre de Jesus", tag: "Script Lettering", image: "/images/cap-logo/hay-poder-jesus-script-black-cap-embroidery.webp" },
   { title: "Brahman Bull Patch Trucker", tag: "Patch Cap", image: "/images/cap-logo/brahman-bull-patch-trucker-cap-embroidery.webp" },
   { title: "Yeshua Raised Script", tag: "Raised Script", image: "/images/cap-logo/yeshua-raised-script-turquoise-cap-embroidery.webp" },
@@ -20,8 +28,8 @@ export default function RecentCapOrders() {
           Recent Cap Embroidery Orders
         </h2>
         <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-navy-950/70">
-          Real caps stitched from our files: script and gothic lettering, raised script, flag and monogram designs,
-          and patch caps on structured and trucker blanks.
+          Real caps stitched from our files: portrait stitch work, scenic fills, crown-to-brim florals, script and gothic
+          lettering, raised script, flag monograms, and trucker caps with side-panel embroidery.
         </p>
         <ul className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
           {RECENT_CAP_ORDERS.map((order) => (
