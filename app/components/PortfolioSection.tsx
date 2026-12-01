@@ -34,7 +34,7 @@ const ARCHIVED_ITEMS = [
     category: "cap-logo",
     title: "Cap / Hat Logos",
     image: "/images/cap-logo/custom-headwear-cap-logo-embroidery-digitizing-dst.webp",
-    count: 40,
+    count: 55,
     slug: "/portfolio?category=cap-logo",
   },
   {
