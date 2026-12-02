@@ -42,7 +42,7 @@ const SOCIALS = [
   },
   {
     label: "TikTok",
-    href: "https://www.tiktok.com/@velora.digitizing",
+    href: "https://www.tiktok.com/@velora.digitizing/",
     Icon: FaTiktok,
   },
   { label: "X", href: "https://x.com/burlinleo", Icon: FaXTwitter },
