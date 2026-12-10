@@ -16,7 +16,7 @@ export const post: BlogPost = {
     "laser engraved leather patches"
   ],
   "publishedAt": "2026-10-25",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-10",
   "readTime": 9,
   "image": "/images/blog/custom-leather-patches-for-hats-guide.webp",
   "imagePrompt": "Macro top-down shot of a custom laser engraved tan leather patch with crisp debossed outdoor mountain logo on a charcoal Richardson trucker hat, rustic leather grain, 16:9.",
@@ -26,6 +26,10 @@ export const post: BlogPost = {
     "href": "/vector-art"
   },
   "faqs": [
+    {
+      "question": "What oz leather is best for hat patches?",
+      "answer": "Most leather hat patches are cut from 4 to 5 oz leather, about 1.6 to 2.0 mm thick. That weight is firm enough to hold a crisp engraving and a clean cut edge, and thin enough to heat press or sew onto a cap. Thinner 2 to 3 oz leather (about 0.8 to 1.2 mm) bends more easily around a curved crown but holds less engraving depth. One leather ounce equals about 1/64 inch (0.4 mm)."
+    },
     {
       "question": "How do you put a leather patch on a hat?",
       "answer": "Most leather hat patches are heat pressed. Pre-press the cap for a few seconds to remove moisture, place the adhesive-backed patch, cover it with a Teflon sheet or silicone pad, and press with a curved hat press. A common starting point for a dual-platen hat press is about 280 F on top and about 320 F on the bottom, medium pressure, for 15 to 30 seconds. Let the hat cool before handling. For hats that will see sweat and rain, stitch around the edge as well."

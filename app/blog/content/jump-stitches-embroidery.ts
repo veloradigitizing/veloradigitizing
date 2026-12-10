@@ -15,6 +15,7 @@ export const post: BlogPost = {
     "embroidery jump stitches"
   ],
   "publishedAt": "2026-11-14",
+  "updatedAt": "2026-12-10",
   "readTime": 8,
   "image": "/images/blog/common-embroidery-digitizing-mistakes.webp",
   "imagePrompt": "Macro photo of the front of an embroidered lettering design in the hoop, several loose connecting threads running between letters, small curved embroidery scissors about to snip one jump thread, soft side light, 16:9, no text.",
@@ -136,7 +137,25 @@ export const post: BlogPost = {
     },
     {
       "type": "tip",
-      "text": "If you are editing a file yourself, many programs (PE-Design, Hatch, Embrilliance) let you set a minimum jump length that gets converted into a trim. On a machine that can trim, setting this correctly removes most hand cutting."
+      "text": "On a machine that can trim, the jump-trim setting usually removes most hand cutting. Brother machines, for example, let you choose a jump length from 5 mm to 50 mm; the longer the setting, the fewer trims the machine makes."
+    },
+    {
+      "type": "h2",
+      "text": "How to Get Rid of Jump Stitches in Embrilliance"
+    },
+    {
+      "type": "p",
+      "text": "Embrilliance cannot delete the jumps a design needs: when two shapes are separate, the machine still has to travel between them. What you can do is reduce how many jumps sew and how visible they are:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Merge and re-sort colors:** when you combine designs or add lettering, sew all areas of the same color together so the machine is not jumping back and forth between them.",
+        "**Use Remove overlaps:** when one design sits on top of another, this removes the hidden stitches underneath, which also removes the travel to and from them.",
+        "**Save in your machine's own format** (for example PES for Brother) so trim commands are kept, then set the jump-trim length on the machine.",
+        "**Trim what is left by hand** with curved embroidery scissors or snips, close to the fabric, after the design finishes.",
+        "**If a design is full of jumps**, the file itself is the problem. A redigitized file with better sequencing usually sews with far fewer."
+      ]
     },
     {
       "type": "h2",

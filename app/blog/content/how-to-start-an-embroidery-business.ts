@@ -15,7 +15,7 @@ export const post: BlogPost = {
     "embroidery business tips"
   ],
   "publishedAt": "2026-11-07",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-10",
   "readTime": 10,
   "image": "/images/blog/how-to-start-an-embroidery-business.webp",
   "imagePrompt": "Home-based embroidery business workspace with a compact multi-needle machine, shelves of thread and blank caps, laptop and shipping boxes, natural light, 16:9.",
@@ -220,6 +220,14 @@ export const post: BlogPost = {
     {
       "type": "h2",
       "text": "Step 5: Set Your Prices"
+    },
+    {
+      "type": "h3",
+      "text": "How Much to Charge for Monogramming"
+    },
+    {
+      "type": "p",
+      "text": "For a simple three-letter monogram on an item the customer supplies, many shops charge about **$10 to $20 per item**; gift retailers often list $15 to $17 per piece. Charge more for a second line, a larger size, specialty thread or hard-to-hoop items such as bags and towels, and give a lower per-piece price on bulk orders. Before you set your price, check what shops near you charge."
     },
     {
       "type": "ol",
