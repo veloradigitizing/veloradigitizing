@@ -290,7 +290,7 @@ export const post: BlogPost = {
       "type": "ul",
       "items": [
         "**Caps and hats:** embroidery, including raised [3D puff embroidery](/services/3d-puff-digitizing). See [cap logo digitizing](/services/cap-logo-digitizing).",
-        "**Polos and work shirts:** embroidery for a professional look. See [best polo shirts for embroidery](/blog/best-polo-shirts-for-embroidery).",
+        "**Polos and work shirts:** embroidery for a professional look. See best polo shirts for embroidery.",
         "**Hoodies and jackets:** both work; embroidery for chest logos, screen printing or [applique](/services/applique-digitizing) for large back designs.",
         "**T-shirts:** screen printing for big graphics; small embroidered logos also work. See [how to embroider a shirt](/blog/how-to-embroider-a-shirt).",
         "**Bags and totes:** embroidery for canvas totes. See [tote bag embroidery](/blog/tote-bag-embroidery-guide)."

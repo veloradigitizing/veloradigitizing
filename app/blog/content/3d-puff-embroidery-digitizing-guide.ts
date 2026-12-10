@@ -349,7 +349,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "For more font ideas that also work flat, see the [best fonts for embroidery](/blog/best-fonts-for-embroidery), and compare the look in [flat embroidery vs 3D puff](/blog/flat-embroidery-vs-3d-puff)."
+      "text": "For more font ideas that also work flat, see the [best fonts for embroidery](/blog/best-fonts-for-embroidery), and compare the look in flat embroidery vs 3D puff."
     },
     {
       "type": "h2",

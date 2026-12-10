@@ -133,7 +133,7 @@ export const post: BlogPost = {
       "type": "ul",
       "items": [
         "Steep, frustrating learning curve: Expect to spend 15 to 30 hours learning XML parameters and command markers.",
-        "No smart auto-underlay: You must calculate and set [center-walk and tatami underlay scaffolding](/blog/embroidery-underlay-types-explained) manually.",
+        "No smart auto-underlay: You must calculate and set center-walk and tatami underlay scaffolding manually.",
         "Frequent path direction bugs: If two vector rails have mismatched node counts, satin columns twist into knots.",
         "No built-in cap or puff presets: Digitizing curved [cap logos](/blog/cap-hat-logo-embroidery-digitizing-guide) or [3D puff foam](/blog/3d-puff-embroidery-digitizing-guide) requires tedious manual compensation."
       ]

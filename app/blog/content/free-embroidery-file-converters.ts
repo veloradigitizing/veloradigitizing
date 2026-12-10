@@ -162,7 +162,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "**DST to PES** is the most common request, usually from a home embroiderer who received a commercial file. The stitches convert cleanly; the work is in color. Expect to set every thread color by hand, and check that the design is not larger than your Brother or Babylock hoop. Many commercial DST files were digitized for 12 by 12 inch fields."
+      "text": "**DST to PES** is the most common request, usually from a home embroiderer who received a commercial file. The stitches convert cleanly; the work is in color. Expect to set every thread color by hand, and check that the design is not larger than your Brother or Babylock hoop. Many commercial DST files were digitized for 12 by 12 inch fields. For PES versions and loading designs by USB, see our [Brother embroidery file type guide](/blog/brother-embroidery-machine-file-type)."
     },
     {
       "type": "p",

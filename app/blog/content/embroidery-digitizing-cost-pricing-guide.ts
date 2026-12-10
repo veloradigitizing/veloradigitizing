@@ -102,7 +102,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Two things stand out. First, the spread for the same left chest logo is $6.99 to $25, so the provider you choose matters more than the design. Second, almost every provider that quotes a very low per-stitch rate also has a minimum charge, so a tiny design never actually costs $1."
+      "text": "Two things stand out. First, the spread for the same left chest logo is $6.99 to $25, so the provider you choose matters more than the design. Second, almost every provider that quotes a very low per-stitch rate also has a minimum charge, so a tiny design never actually costs $1. Our [comparison of embroidery digitizing companies in the USA](/blog/best-online-embroidery-digitizing-services-comparison-guide) looks at what else separates them besides price."
     },
     {
       "type": "h2",

@@ -35,7 +35,7 @@ export const post: BlogPost = {
     },
     {
       "question": "What is the smallest text size for machine embroidery?",
-      "answer": "With standard 40 weight thread, about 5 mm (roughly 0.20 inches) capital height is a safe minimum for satin lettering. Smaller text needs finer thread, a smaller needle and special digitizing. Our [small text embroidery guide](/blog/how-to-digitize-small-text-micro-lettering-embroidery) explains the settings."
+      "answer": "With standard 40 weight thread, about 5 mm (roughly 0.20 inches) capital height is a safe minimum for satin lettering. Smaller text needs finer thread, a smaller needle and special digitizing. Our small text embroidery guide explains the settings."
     },
     {
       "question": "What are the best fonts for embroidery names?",
@@ -215,7 +215,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Names appear on towels, baby blankets, team jackets and workwear. The fabric decides the font:"
+      "text": "Names appear on towels, [baby blankets](/blog/baby-blanket-embroidery-guide), team jackets and workwear. The fabric decides the font:"
     },
     {
       "type": "ul",

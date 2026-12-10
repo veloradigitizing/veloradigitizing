@@ -215,7 +215,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "For font choices that stay readable at small sizes, see the [best fonts for embroidery](/blog/best-fonts-for-embroidery). Fine lettering also depends on thread and needle: read our [embroidery thread weight guide](/blog/embroidery-thread-weight-guide) and [machine embroidery needle size guide](/blog/embroidery-machine-needle-size-guide)."
+      "text": "For font choices that stay readable at small sizes, see the best fonts for embroidery. Fine lettering also depends on thread and needle: read our [embroidery thread weight guide](/blog/embroidery-thread-weight-guide) and [machine embroidery needle size guide](/blog/embroidery-machine-needle-size-guide)."
     }
   ]
 };

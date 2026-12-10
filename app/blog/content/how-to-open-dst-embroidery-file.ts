@@ -296,7 +296,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Many viewers can save a DST in another machine format such as PES or JEF. This changes the container, not the stitches, so quality stays the same as the original DST. If your machine needs a format you do not have, it is often easier to ask your digitizer for it. We deliver DST, PES, EXP, JEF and other formats with every order."
+      "text": "Many viewers can save a DST in another machine format such as PES or JEF. This changes the container, not the stitches, so quality stays the same as the original DST. If your machine needs a format you do not have, it is often easier to ask your digitizer for it. If the machine does not show the file at all, work through [why an embroidery machine is not reading a design file](/blog/embroidery-machine-not-reading-design-file). We deliver DST, PES, EXP, JEF and other formats with every order."
     },
     {
       "type": "h2",

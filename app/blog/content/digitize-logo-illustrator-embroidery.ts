@@ -114,7 +114,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Export after the cleanup, not before. Which format you choose depends on what will open it next."
+      "text": "Export after the cleanup, not before. Which format you choose depends on what will open it next. The same master vector also serves screen printing; see [vector art for screen printing vs embroidery](/blog/vector-art-for-screen-printing-vs-embroidery)."
     },
     {
       "type": "ul",

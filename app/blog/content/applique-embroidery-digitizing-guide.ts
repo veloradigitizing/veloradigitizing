@@ -60,7 +60,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Because large areas are covered with fabric instead of fill stitches, applique cuts stitch counts on big designs, sews faster and gives the layered look seen on varsity jackets, cheer uniforms and hockey jerseys. This guide covers the sequence in detail, border and tackdown widths, in-hoop trimming versus pre-cut pieces, reverse and puff applique, and the software options including a free one. If you need a file built, see our [applique digitizing service](/services/applique-digitizing)."
+      "text": "Because large areas are covered with fabric instead of fill stitches, applique cuts stitch counts on big designs, sews faster and gives the layered look seen on varsity jackets, cheer uniforms and hockey jerseys. For when it beats plain fill stitching, see [embroidery vs applique](/blog/embroidery-vs-applique). This guide covers the sequence in detail, border and tackdown widths, in-hoop trimming versus pre-cut pieces, reverse and puff applique, and the software options including a free one. If you need a file built, see our [applique digitizing service](/services/applique-digitizing)."
     },
     {
       "type": "h2",

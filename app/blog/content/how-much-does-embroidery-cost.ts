@@ -39,7 +39,7 @@ export const post: BlogPost = {
     },
     {
       "question": "Why is embroidery more expensive than screen printing for small orders?",
-      "answer": "Embroidery cost is mostly machine time per piece, so the price per item does not fall as fast with quantity as screen printing. Screen printing has higher setup work but very fast printing. For small runs and premium items like caps and polos, embroidery is often worth the extra cost because it lasts longer."
+      "answer": "Embroidery cost is mostly machine time per piece, so the price per item does not fall as fast with quantity as screen printing. Screen printing has higher setup work but very fast printing. For small runs and premium items like caps and polos, embroidery is often worth the extra cost because it lasts longer. To compare cost with printing for small full-color runs, see [embroidery vs DTF printing](/blog/embroidery-vs-dtf-printing)."
     },
     {
       "question": "How can I lower my embroidery cost?",

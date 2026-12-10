@@ -43,7 +43,7 @@ export const post: BlogPost = {
     },
     {
       "question": "Satin stitch vs fill stitch: which should I use?",
-      "answer": "Use satin for narrow shapes, lettering and borders where you want shine. Use a fill stitch for wide areas, because long satin stitches would snag. See our [embroidery fill stitches guide](/blog/embroidery-fill-stitches-guide)."
+      "answer": "Use satin for narrow shapes, lettering and borders where you want shine. Use a fill stitch for wide areas, because long satin stitches would snag. See our embroidery fill stitches guide."
     },
     {
       "question": "How many strands of floss should I use for satin stitch?",

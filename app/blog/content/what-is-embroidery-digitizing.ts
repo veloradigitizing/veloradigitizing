@@ -29,7 +29,7 @@ export const post: BlogPost = {
   "faqs": [
     {
       "question": "What is embroidery digitizing?",
-      "answer": "Embroidery digitizing is the process of turning artwork (a logo, text or drawing) into a stitch file that an embroidery machine can read, such as DST or PES. The digitizer decides stitch types, stitch direction, density, underlay, pull compensation and sewing order, so the design stitches cleanly on a specific fabric at a specific size. For the step-by-step process, see our guide on [how to digitize a logo for embroidery](/blog/how-to-digitize-embroidery-designs)."
+      "answer": "Embroidery digitizing is the process of turning artwork (a logo, text or drawing) into a stitch file that an embroidery machine can read, such as DST or PES. The digitizer decides stitch types, stitch direction, density, underlay, pull compensation and sewing order, so the design stitches cleanly on a specific fabric at a specific size. For the step-by-step process, see our guide on how to digitize a logo for embroidery."
     },
     {
       "question": "How long does it take to digitize an embroidery design?",

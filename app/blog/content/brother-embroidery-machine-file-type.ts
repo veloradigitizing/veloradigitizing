@@ -42,7 +42,7 @@ export const post: BlogPost = {
     },
     {
       "question": "Is PES better than DST?",
-      "answer": "Neither is better in stitch quality; they are containers for the same stitches. PES can store thread colors and preview information for Brother machines, while DST is the commercial standard and stores no colors. See [DST vs PES vs JEF](/blog/dst-vs-pes-vs-jef-embroidery-file-formats)."
+      "answer": "Neither is better in stitch quality; they are containers for the same stitches. PES can store thread colors and preview information for Brother machines, while DST is the commercial standard and stores no colors. See DST vs PES vs JEF."
     },
     {
       "question": "Can a Brother embroidery machine read JEF or VP3 files?",

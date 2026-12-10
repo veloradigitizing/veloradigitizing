@@ -218,7 +218,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Pick the right frame for chest designs with our [embroidery hoop sizes chart](/blog/embroidery-hoop-sizes-chart), and see [how to convert a photo to embroidery](/blog/convert-photo-to-embroidery-guide) for pet and portrait hoodies."
+      "text": "Pick the right frame for chest designs with our embroidery hoop sizes chart, and see [how to convert a photo to embroidery](/blog/convert-photo-to-embroidery-guide) for pet and portrait hoodies."
     }
   ]
 };

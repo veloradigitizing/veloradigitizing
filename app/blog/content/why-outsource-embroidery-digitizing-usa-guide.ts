@@ -46,7 +46,7 @@ export const post: BlogPost = {
     },
     {
       "question": "What software do in-house digitizers use?",
-      "answer": "Professional shops mostly use Wilcom EmbroideryStudio, Pulse or Hatch; home and small shops use Hatch, Brother PE-Design, Embrilliance StitchArtist or the free Ink/Stitch. Prices range from free to several thousand dollars. See our [embroidery digitizing software comparison](/blog/wilcom-vs-hatch-vs-brother-pe-design-embroidery-software)."
+      "answer": "Professional shops mostly use Wilcom EmbroideryStudio, Pulse or Hatch; home and small shops use Hatch, Brother PE-Design, Embrilliance StitchArtist or the free Ink/Stitch. Prices range from free to several thousand dollars. See our embroidery digitizing software comparison."
     }
   ],
   "content": [

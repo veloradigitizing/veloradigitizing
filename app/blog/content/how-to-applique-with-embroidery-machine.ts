@@ -196,7 +196,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "A Cricut, Silhouette or Brother ScanNCut cuts the shape from fusible-backed fabric using an SVG or DXF of the placement outline, slightly reduced so the border covers the edge. This is the production method for lettering and multi-piece designs. The cut file has to come from the digitizer or be exported from your software; the [applique digitizing guide](/blog/applique-embroidery-digitizing-guide) explains what to ask for."
+      "text": "A Cricut, Silhouette or Brother ScanNCut cuts the shape from fusible-backed fabric using an SVG or DXF of the placement outline, slightly reduced so the border covers the edge. This is the production method for lettering and multi-piece designs. The cut file has to come from the digitizer or be exported from your software; the applique digitizing guide explains what to ask for."
     },
     {
       "type": "h2",
@@ -211,7 +211,7 @@ export const post: BlogPost = {
         "**Minky and plush** need a topper and a tackdown that goes through the pile; let the digitizer know the fabric in advance.",
         "**Towel or terry** as the base garment needs cutaway stabilizer plus a topper so the placement line is visible and the border does not disappear into the loops.",
         "**Fusible web** on the back of any applique fabric reduces fraying, stops shifting and makes pre-cutting possible. Lightweight web keeps the piece soft; heavy web can make the stitched area stiff.",
-        "**Stabilizer follows the garment, not the applique.** Cutaway or no-show mesh for knits, tearaway for wovens, both plus a topper for textured fabrics. See the [stabilizer by fabric chart](/blog/embroidery-stabilizer-guide-cutaway-vs-tearaway)."
+        "**Stabilizer follows the garment, not the applique.** Cutaway or no-show mesh for knits, tearaway for wovens, both plus a topper for textured fabrics. See the stabilizer by fabric chart."
       ]
     },
     {
@@ -278,7 +278,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Match the applique fabric to the garment weight: a heavy twill on a thin T-shirt pulls and puckers, while light cotton on a sweatshirt can disappear. If you are still deciding between applique and plain stitching, read [embroidery vs applique](/blog/embroidery-vs-applique)."
+      "text": "Match the applique fabric to the garment weight: a heavy twill on a thin T-shirt pulls and puckers, while light cotton on a sweatshirt can disappear. If you are still deciding between applique and plain stitching, read embroidery vs applique."
     },
     {
       "type": "h2",

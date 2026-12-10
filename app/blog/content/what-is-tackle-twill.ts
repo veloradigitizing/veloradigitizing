@@ -35,7 +35,7 @@ export const post: BlogPost = {
     },
     {
       "question": "Is tackle twill the same as applique?",
-      "answer": "Tackle twill is a type of applique. Applique means sewing a fabric piece onto a garment; tackle twill specifically uses sturdy twill fabric, usually for bold lettering and numbers. See our [applique embroidery digitizing guide](/blog/applique-embroidery-digitizing-guide)."
+      "answer": "Tackle twill is a type of applique. Applique means sewing a fabric piece onto a garment; tackle twill specifically uses sturdy twill fabric, usually for bold lettering and numbers. See our applique embroidery digitizing guide."
     },
     {
       "question": "Is tackle twill better than embroidery?",
@@ -128,7 +128,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "The machine stops after the placement line so the operator can position the twill, and a two-color design repeats these steps for each layer, starting with the bottom one. Our [applique digitizing guide](/blog/applique-embroidery-digitizing-guide) covers this sequence in detail."
+      "text": "The machine stops after the placement line so the operator can position the twill, and a two-color design repeats these steps for each layer, starting with the bottom one. Our [applique digitizing guide](/blog/applique-embroidery-digitizing-guide) covers this sequence in detail. To sew it yourself, follow [how to applique with an embroidery machine](/blog/how-to-applique-with-embroidery-machine)."
     },
     {
       "type": "h2",

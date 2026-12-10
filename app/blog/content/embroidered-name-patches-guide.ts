@@ -31,7 +31,7 @@ export const post: BlogPost = {
     },
     {
       "question": "What font is best for name patches?",
-      "answer": "Classic script fonts give the vintage workwear look, while block letters are easiest to read from a distance. Keep letters at least about 5 mm tall and strokes bold. See [best fonts for embroidery](/blog/best-fonts-for-embroidery)."
+      "answer": "Classic script fonts give the vintage workwear look, while block letters are easiest to read from a distance. Keep letters at least about 5 mm tall and strokes bold. See best fonts for embroidery."
     },
     {
       "question": "Should name patches be iron-on or sew-on?",

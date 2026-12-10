@@ -176,7 +176,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Auto tools are free or come with software that costs anywhere from a monthly subscription to over $1,000. Manual digitizing is a per-design cost. Velora's plans are $6.99 (up to 5,000 stitches, 24 to 48 hours, 1 revision), $12.99 (up to 15,000 stitches, 12 to 24 hours, 3 revisions) and $19.99 Rush (unlimited stitches and revisions, 2 to 4 hours). See the [digitizing cost guide](/blog/embroidery-digitizing-cost-pricing-guide) for how other services price files."
+      "text": "Auto tools are free or come with software that costs anywhere from a monthly subscription to over $1,000. Manual digitizing is a per-design cost. Velora's plans are $6.99 (up to 5,000 stitches, 24 to 48 hours, 1 revision), $12.99 (up to 15,000 stitches, 12 to 24 hours, 3 revisions) and $19.99 Rush (unlimited stitches and revisions, 2 to 4 hours). See the [digitizing cost guide](/blog/embroidery-digitizing-cost-pricing-guide) for how other services price files, and our [comparison of embroidery digitizing companies in the USA](/blog/best-online-embroidery-digitizing-services-comparison-guide) for how they differ."
     },
     {
       "type": "p",

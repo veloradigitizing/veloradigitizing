@@ -113,7 +113,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Many embroiderers search for free automatic image-to-DST converters hoping for an instant shortcut. However, loading an auto-converted file directly onto a multi-head commercial machine often results in needle breaks, thread shredding, bird-nesting, and damaged garments. Here is why automated software algorithms fail where professional punchers succeed:"
+      "text": "Many embroiderers search for free automatic image-to-DST converters hoping for an instant shortcut. However, loading an auto-converted file directly onto a multi-head commercial machine often results in needle breaks, thread shredding, bird-nesting, and damaged garments. Free tools do work for changing one stitch format into another, as our [free embroidery file converters comparison](/blog/free-embroidery-file-converters) shows, but they cannot turn a picture into good stitches. Here is why automated software algorithms fail where professional punchers succeed:"
     },
     {
       "type": "ul",

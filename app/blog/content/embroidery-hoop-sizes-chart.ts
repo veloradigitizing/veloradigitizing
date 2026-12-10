@@ -39,7 +39,7 @@ export const post: BlogPost = {
     },
     {
       "question": "What hoop size do I need for a left chest logo?",
-      "answer": "A left chest logo of about 3 to 4 inches wide fits a 4x4 hoop or a small tubular hoop. If the logo is close to 4 inches wide, a 5x7 hoop gives more margin. See our [left chest logo size guide](/blog/left-chest-logo-embroidery-digitizing-guide)."
+      "answer": "A left chest logo of about 3 to 4 inches wide fits a 4x4 hoop or a small tubular hoop. If the logo is close to 4 inches wide, a 5x7 hoop gives more margin. See our left chest logo size guide."
     },
     {
       "question": "What is the difference between hoop size and sewing field?",
@@ -212,7 +212,7 @@ export const post: BlogPost = {
       "type": "ul",
       "items": [
         "**Left chest:** 4x4 or a small tubular hoop for logos up to about 4 inches wide. See the [left chest placement guide](/blog/left-chest-logo-embroidery-digitizing-guide).",
-        "**Caps:** a cap frame or cap hoop; files must be made for caps. See [cap and hat logo digitizing](/services/cap-logo-digitizing).",
+        "**Caps:** a cap frame or cap hoop; files must be made for caps. See [cap and hat logo digitizing](/services/cap-logo-digitizing), or [how to embroider a hat with an embroidery machine](/blog/how-to-embroider-a-hat-with-embroidery-machine) for single-needle machines.",
         "**Beanies:** a small hoop or beanie clamp on the unfolded cuff. See the [beanie embroidery guide](/blog/beanie-embroidery-digitizing-guide).",
         "**Hoodies:** 6x10 or larger for chest designs. See the [hoodie embroidery guide](/blog/hoodie-embroidery-digitizing-guide).",
         "**Jacket backs:** the largest frame your machine supports. See the [jacket back digitizing guide](/blog/jacket-back-embroidery-digitizing-guide).",

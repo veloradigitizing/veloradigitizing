@@ -47,7 +47,7 @@ export const post: BlogPost = {
     },
     {
       "question": "What is the difference between chain stitch and chenille?",
-      "answer": "Both are made on the same type of machine. Chain stitch keeps the loops flat on the surface, while chenille (moss stitch) leaves loops standing up to create a fuzzy texture. See our [chenille and varsity patch guide](/blog/chenille-and-varsity-jacket-patch-digitizing-guide)."
+      "answer": "Both are made on the same type of machine. Chain stitch keeps the loops flat on the surface, while chenille (moss stitch) leaves loops standing up to create a fuzzy texture. See our chenille and varsity patch guide."
     },
     {
       "question": "How many strands of floss should I use for chain stitch?",

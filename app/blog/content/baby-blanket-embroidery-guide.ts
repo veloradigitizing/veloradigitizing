@@ -43,7 +43,7 @@ export const post: BlogPost = {
     },
     {
       "question": "What fonts work best on baby blankets?",
-      "answer": "Bold scripts with thick strokes, rounded sans-serifs and simple block letters work best. Thin, delicate fonts disappear into fleece and minky. See [best fonts for embroidery](/blog/best-fonts-for-embroidery)."
+      "answer": "Bold scripts with thick strokes, rounded sans-serifs and simple block letters work best. Thin, delicate fonts disappear into fleece and minky. See best fonts for embroidery."
     },
     {
       "question": "What size should a name be on a baby blanket?",
@@ -143,6 +143,7 @@ export const post: BlogPost = {
         "**Name width:** about 4 to 8 inches depending on blanket size.",
         "**Letter height:** at least about 1 inch for block letters; 1.5 inches or more for scripts.",
         "**Fonts:** bold script or rounded sans-serif; see [best fonts for embroidery](/blog/best-fonts-for-embroidery).",
+        "**Handwritten names:** a parent's or grandparent's handwriting can be stitched too; see [how to digitize handwriting for embroidery](/blog/how-to-digitize-handwriting-signature-embroidery).",
         "**Extras:** small motifs like stars, moons or animals next to the name."
       ]
     },
