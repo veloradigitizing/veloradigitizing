@@ -154,7 +154,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "An applique file is about **sequence and stops**: a placement run, a programmed stop, a tackdown stitch matched to the fabric, a trim stop if you cut in the hoop, then the border. The digitizer also decides whether you need a **cut file** (SVG, DXF or AI) so a laser or cutter can produce the fabric pieces in advance, and whether the border should be satin, a decorative stitch or a blanket stitch. The [applique digitizing guide](/blog/applique-embroidery-digitizing-guide) has the width tables; the [step-by-step machine tutorial](/blog/how-to-applique-with-embroidery-machine) shows how the file runs on the machine."
+      "text": "An applique file is about **sequence and stops**: a placement run, a programmed stop, a tackdown stitch matched to the fabric, a trim stop if you cut in the hoop, then the border. The digitizer also decides whether you need a **cut file** (SVG, DXF or AI) so a laser or cutter can produce the fabric pieces in advance, and whether the border should be satin, a decorative stitch or a blanket stitch. The applique digitizing guide has the width tables; the [step-by-step machine tutorial](/blog/how-to-applique-with-embroidery-machine) shows how the file runs on the machine."
     },
     {
       "type": "table",
@@ -204,7 +204,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "The standard for logos, lettering and team wear. After the tackdown, a satin border of about 3.5-5 mm covers the cut edge completely. Variants use a blanket stitch, a bean stitch or a decorative motif as the border. This is the type most digitizing orders mean when they say applique, and it is what the [applique digitizing service](/services/applique-digitizing) produces by default."
+      "text": "The standard for logos, lettering and team wear. After the tackdown, a satin border of about 3.5-5 mm covers the cut edge completely. Variants use a blanket stitch, a bean stitch or a decorative motif as the border. This is the type most digitizing orders mean when they say applique, and it is what the applique digitizing service produces by default."
     },
     {
       "type": "h3",
@@ -243,7 +243,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Whichever you choose, the file decides the result. Share the garment, the finished size and the fabric you plan to use, and ask for the stitch count with the quote. For applique, also ask for the border width and whether a cut file is included; for embroidery, ask how small text and thin outlines will be handled. Velora's [applique digitizing service](/services/applique-digitizing) and standard logo digitizing both start with that brief."
+      "text": "Whichever you choose, the file decides the result. Share the garment, the finished size and the fabric you plan to use, and ask for the stitch count with the quote. For applique, also ask for the border width and whether a cut file is included; for embroidery, ask how small text and thin outlines will be handled. Velora's applique digitizing service and standard logo digitizing both start with that brief."
     }
   ]
 };

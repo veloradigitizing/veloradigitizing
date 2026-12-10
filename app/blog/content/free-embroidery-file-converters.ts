@@ -117,7 +117,7 @@ export const post: BlogPost = {
     {
       "type": "ol",
       "items": [
-        "Check which format your machine reads before you start. Tajima and most commercial multi-heads use **DST**, Brother and Babylock use **PES**, Janome uses **JEF**, Melco and Bernina use **EXP**, Husqvarna Viking and Pfaff use **VP3**. The [formats guide](/blog/dst-vs-pes-vs-jef-embroidery-file-formats) has the full list by brand.",
+        "Check which format your machine reads before you start. Tajima and most commercial multi-heads use **DST**, Brother and Babylock use **PES**, Janome uses **JEF**, Melco and Bernina use **EXP**, Husqvarna Viking and Pfaff use **VP3**. The formats guide has the full list by brand.",
         "Open the converter and add your source file. Browser tools that process locally will say so; if a tool asks you to upload to a server, decide whether that is acceptable for a client's logo.",
         "Preview the design. Check the stitch count, the finished size in millimetres or inches, and the number of color stops against what the digitizer sent you.",
         "Choose the output format. Do not resize at this step unless the change is well under 10 percent.",
@@ -166,7 +166,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "**PES to DST** goes the other way, from a home design to a commercial machine. Colors are lost on purpose because DST has nowhere to put them, so print the color sequence first. Also check for a **PEC** block or embedded preview: some converters drop it, which is fine, while others fail on it. The [DST vs PES vs JEF guide](/blog/dst-vs-pes-vs-jef-embroidery-file-formats) explains the color palette limits of each format in more depth."
+      "text": "**PES to DST** goes the other way, from a home design to a commercial machine. Colors are lost on purpose because DST has nowhere to put them, so print the color sequence first. Also check for a **PEC** block or embedded preview: some converters drop it, which is fine, while others fail on it. The DST vs PES vs JEF guide explains the color palette limits of each format in more depth."
     },
     {
       "type": "h2",
@@ -190,7 +190,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Where they fall short is predictable: small text, thin outlines, gradients, photos, anything on a curved cap frame, and 3D puff. Automatic tracing does not set pull compensation for the fabric, does not sequence a cap center-out, and does not add end caps for foam. Those are decisions a person makes. The [PNG to DST guide](/blog/convert-png-jpg-to-dst-embroidery-file) shows what the free converters produce on real artwork, and the [photo to embroidery guide](/blog/convert-photo-to-embroidery-guide) covers why photographs need a different approach altogether."
+      "text": "Where they fall short is predictable: small text, thin outlines, gradients, photos, anything on a curved cap frame, and 3D puff. Automatic tracing does not set pull compensation for the fabric, does not sequence a cap center-out, and does not add end caps for foam. Those are decisions a person makes. The PNG to DST guide shows what the free converters produce on real artwork, and the [photo to embroidery guide](/blog/convert-photo-to-embroidery-guide) covers why photographs need a different approach altogether."
     },
     {
       "type": "tip",

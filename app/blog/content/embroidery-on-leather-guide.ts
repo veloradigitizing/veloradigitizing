@@ -187,7 +187,7 @@ export const post: BlogPost = {
         "**Prefer satin and running stitches:** [satin columns](/blog/satin-stitch-embroidery-guide) and outlines look clean; large [fill areas](/blog/embroidery-fill-stitches-guide) should be avoided or kept open.",
         "**Avoid layered colors:** stacked objects double the needle holes.",
         "**Minimal pull compensation:** leather does not shrink in like knits.",
-        "**Bold lettering:** see [best fonts for embroidery](/blog/best-fonts-for-embroidery)."
+        "**Bold lettering:** see best fonts for embroidery."
       ]
     },
     {
@@ -196,7 +196,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Leather jacket backs are popular, but large dense designs stress the hide. Use applique to cover big areas with fabric instead of stitches; see [applique digitizing](/services/applique-digitizing). For panels that are hard to hoop, an embroidered patch sewn on later is safer. Related guides: [jacket back digitizing](/blog/jacket-back-embroidery-digitizing-guide) and [denim jacket embroidery](/blog/denim-jacket-embroidery-guide)."
+      "text": "Leather jacket backs are popular, but large dense designs stress the hide. Use applique to cover big areas with fabric instead of stitches; see applique digitizing. For panels that are hard to hoop, an embroidered patch sewn on later is safer. Related guides: jacket back digitizing and denim jacket embroidery."
     },
     {
       "type": "h2",
@@ -204,11 +204,11 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Removing stitches from leather leaves the holes behind, so plan the design carefully before you stitch. If a logo must change, cover it with a new design or patch. See [how to remove embroidery from a shirt or jacket](/blog/how-to-remove-embroidery-from-a-shirt)."
+      "text": "Removing stitches from leather leaves the holes behind, so plan the design carefully before you stitch. If a logo must change, cover it with a new design or patch. See how to remove embroidery from a shirt or jacket."
     },
     {
       "type": "p",
-      "text": "Need a leather-friendly file? Send your logo, the leather type and finished size through our [contact page](/contact), or check [digitizing prices](/pricing). For hats, compare [cap logo digitizing](/services/cap-logo-digitizing) with leather patches."
+      "text": "Need a leather-friendly file? Send your logo, the leather type and finished size through our [contact page](/contact), or check [digitizing prices](/pricing). For hats, compare cap logo digitizing with leather patches."
     }
   ]
 };

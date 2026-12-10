@@ -39,11 +39,11 @@ export const post: BlogPost = {
     },
     {
       "question": "What sells best for a new embroidery business?",
-      "answer": "Caps, polos, hoodies and workwear for local businesses, teams and schools are steady sellers. Personalized items such as [baby blankets](/blog/baby-blanket-embroidery-guide), towels and [tote bags](/blog/tote-bag-embroidery-guide) work well online and at markets."
+      "answer": "Caps, polos, hoodies and workwear for local businesses, teams and schools are steady sellers. Personalized items such as [baby blankets](/blog/baby-blanket-embroidery-guide), towels and tote bags work well online and at markets."
     },
     {
       "question": "How do I price embroidery as a beginner?",
-      "answer": "Price by stitch count and quantity, add the garment cost and a digitizing or setup fee, and set a minimum order. Check what local shops charge and avoid underpricing. Our [embroidery cost guide](/blog/how-much-does-embroidery-cost) shows how typical pricing charts are built."
+      "answer": "Price by stitch count and quantity, add the garment cost and a digitizing or setup fee, and set a minimum order. Check what local shops charge and avoid underpricing. Our embroidery cost guide shows how typical pricing charts are built."
     },
     {
       "question": "Is an embroidery business profitable?",
@@ -81,7 +81,7 @@ export const post: BlogPost = {
         ],
         [
           "Teams and schools",
-          "Caps, hoodies, jackets, [name patches](/blog/embroidered-name-patches-guide)",
+          "Caps, hoodies, jackets, name patches",
           "Seasonal bulk orders",
           "Busy before each season; names and numbers add setup time"
         ],
@@ -93,7 +93,7 @@ export const post: BlogPost = {
         ],
         [
           "Fashion and merch",
-          "Custom caps, [denim jackets](/blog/denim-jacket-embroidery-guide), patches",
+          "Custom caps, denim jackets, patches",
           "Small runs for brands and creators",
           "Design-led; quality expectations are high"
         ]
@@ -121,9 +121,9 @@ export const post: BlogPost = {
       "items": [
         "Embroidery machine plus a cap frame if you plan to sell hats.",
         "A range of hoops for left chest, full front and small items.",
-        "Polyester thread in common colors; see the [thread weight guide](/blog/embroidery-thread-weight-guide).",
+        "Polyester thread in common colors; see the thread weight guide.",
         "Cutaway, tearaway and water-soluble topping; see the [stabilizer guide](/blog/embroidery-stabilizer-guide-cutaway-vs-tearaway).",
-        "Needles in several sizes; see the [needle size guide](/blog/embroidery-machine-needle-size-guide).",
+        "Needles in several sizes; see the needle size guide.",
         "Scissors, trimming tools, a steamer and packaging supplies."
       ]
     },
@@ -313,12 +313,12 @@ export const post: BlogPost = {
         "Using cheap auto-digitized files that cause thread breaks and puckering. See [common digitizing mistakes](/blog/common-embroidery-digitizing-mistakes).",
         "Skipping test sew-outs before large orders.",
         "Buying a machine without local support or training.",
-        "Accepting designs that are too detailed for the size; see [best fonts for embroidery](/blog/best-fonts-for-embroidery)."
+        "Accepting designs that are too detailed for the size; see best fonts for embroidery."
       ]
     },
     {
       "type": "p",
-      "text": "Ready to take your first orders? We offer fast, production-ready files for new shops, including [cap logos](/services/cap-logo-digitizing), [3D puff](/services/3d-puff-digitizing), [applique](/services/applique-digitizing) and [patches](/patches). See [digitizing prices](/pricing) or [contact us](/contact) to set up a wholesale account."
+      "text": "Ready to take your first orders? We offer fast, production-ready files for new shops, including cap logos, 3D puff, applique and patches. See [digitizing prices](/pricing) or [contact us](/contact) to set up a wholesale account."
     }
   ]
 };

@@ -126,7 +126,7 @@ export const post: BlogPost = {
     },
     {
       "type": "tip",
-      "text": "Avoid Machine Downtime: Instead of risking garments on raw auto-generated files, let our master punchers manually convert your artwork into clean, test-sewn production code. Explore our [Custom Embroidery Digitizing Services](/services) with flat-rate plans from $6.99 and 12-24 hour standard delivery."
+      "text": "Avoid Machine Downtime: Instead of risking garments on raw auto-generated files, let our master punchers manually convert your artwork into clean, test-sewn production code. Explore our Custom Embroidery Digitizing Services with flat-rate plans from $6.99 and 12-24 hour standard delivery."
     },
     {
       "type": "h2",
@@ -134,7 +134,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Skip the frustrating software learning curve and get flawless, production-ready Tajima DST files crafted by master punchers. Upload your PNG, JPG, or PDF logo on our [contact page](/contact) or check our [digitizing services](/services) for 12-24 hour standard delivery (2-4 hours on the Rush plan)."
+      "text": "Skip the frustrating software learning curve and get flawless, production-ready Tajima DST files crafted by master punchers. Upload your PNG, JPG, or PDF logo on our [contact page](/contact) or check our digitizing services for 12-24 hour standard delivery (2-4 hours on the Rush plan)."
     },
     {
       "type": "h2",

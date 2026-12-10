@@ -186,7 +186,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "When you budget, include the cost of digitized files for each customer logo. See our guides on [embroidery digitizing cost](/blog/embroidery-digitizing-cost-pricing-guide) and [how much embroidery costs per piece](/blog/how-much-does-embroidery-cost) to plan your own pricing."
+      "text": "When you budget, include the cost of digitized files for each customer logo. See our guides on embroidery digitizing cost and [how much embroidery costs per piece](/blog/how-much-does-embroidery-cost) to plan your own pricing."
     },
     {
       "type": "h2",
@@ -210,11 +210,11 @@ export const post: BlogPost = {
     {
       "type": "ul",
       "items": [
-        "**Caps and hats:** front, side and back logos, plus [3D puff](/services/3d-puff-digitizing) designs.",
-        "**Corporate polos and workwear:** left chest logos; see the [polo shirts for embroidery guide](/blog/best-polo-shirts-for-embroidery).",
-        "**Hoodies and jackets:** chest and [jacket back](/blog/jacket-back-embroidery-digitizing-guide) designs.",
-        "**Beanies, bags and towels:** with the right hoops; see the [beanie guide](/blog/beanie-embroidery-digitizing-guide).",
-        "**Patches and applique:** see [custom patch digitizing](/patches) and [applique digitizing](/services/applique-digitizing)."
+        "**Caps and hats:** front, side and back logos, plus 3D puff designs.",
+        "**Corporate polos and workwear:** left chest logos; see the polo shirts for embroidery guide.",
+        "**Hoodies and jackets:** chest and jacket back designs.",
+        "**Beanies, bags and towels:** with the right hoops; see the beanie guide.",
+        "**Patches and applique:** see custom patch digitizing and applique digitizing."
       ]
     },
     {
@@ -256,7 +256,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "New owners often blame the machine for problems that come from the file, the stabilizer or the needle. Start with well-digitized files, the right backing and fresh needles. Our guides on [stabilizers](/blog/embroidery-stabilizer-guide-cutaway-vs-tearaway), [thread weight](/blog/embroidery-thread-weight-guide) and [puckering and thread breaks](/blog/fix-embroidery-fabric-puckering-and-thread-breaks) cover the basics."
+      "text": "New owners often blame the machine for problems that come from the file, the stabilizer or the needle. Start with well-digitized files, the right backing and fresh needles. Our guides on [stabilizers](/blog/embroidery-stabilizer-guide-cutaway-vs-tearaway), thread weight and [puckering and thread breaks](/blog/fix-embroidery-fabric-puckering-and-thread-breaks) cover the basics."
     },
     {
       "type": "p",

@@ -148,7 +148,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Stitch counts vary a lot with how much of the area is filled; an outline design or one with [applique](/blog/embroidery-vs-applique) fabric areas can be a fraction of a solid fill. Use the [stitch count calculator](/blog/how-to-estimate-embroidery-stitch-count) for your own design."
+      "text": "Stitch counts vary a lot with how much of the area is filled; an outline design or one with [applique](/blog/embroidery-vs-applique) fabric areas can be a fraction of a solid fill. Use the stitch count calculator for your own design."
     },
     {
       "type": "h2",
@@ -233,10 +233,10 @@ export const post: BlogPost = {
       "type": "ul",
       "items": [
         "**Floral and animal back pieces:** colorful [fill stitches](/blog/embroidery-fill-stitches-guide) and [satin details](/blog/satin-stitch-embroidery-guide).",
-        "**Vintage script names:** [chain stitch](/blog/chain-stitch-embroidery-guide) style lettering.",
+        "**Vintage script names:** chain stitch style lettering.",
         "**Metallic accents:** see the [metallic thread guide](/blog/metallic-embroidery-thread-guide).",
-        "**Photo portraits:** see [convert a photo to embroidery](/blog/convert-photo-to-embroidery-guide).",
-        "**Patches:** combine several patches; see [how to make embroidered patches](/blog/how-to-make-embroidered-patches) and [iron-on vs sew-on patches](/blog/iron-on-vs-sew-on-patches)."
+        "**Photo portraits:** see convert a photo to embroidery.",
+        "**Patches:** combine several patches; see how to make embroidered patches and iron-on vs sew-on patches."
       ]
     },
     {
@@ -245,11 +245,11 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Denim is easier than leather, nylon or puffer jackets, which show permanent holes or cannot be hooped flat. For those, see [embroidery on leather](/blog/embroidery-on-leather-guide) or use patches. For hooded styles, see the [hoodie embroidery guide](/blog/hoodie-embroidery-digitizing-guide)."
+      "text": "Denim is easier than leather, nylon or puffer jackets, which show permanent holes or cannot be hooped flat. For those, see embroidery on leather or use patches. For hooded styles, see the hoodie embroidery guide."
     },
     {
       "type": "p",
-      "text": "Planning a custom denim jacket? [Send your artwork](/contact) with the jacket size and back panel measurements, or see [digitizing prices](/pricing). For raised lettering, ask about [3D puff](/services/3d-puff-digitizing) and [applique](/services/applique-digitizing)."
+      "text": "Planning a custom denim jacket? [Send your artwork](/contact) with the jacket size and back panel measurements, or see digitizing prices. For raised lettering, ask about [3D puff](/services/3d-puff-digitizing) and [applique](/services/applique-digitizing)."
     }
   ]
 };

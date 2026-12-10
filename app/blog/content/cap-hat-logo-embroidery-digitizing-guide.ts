@@ -327,7 +327,7 @@ export const post: BlogPost = {
     },
     {
       "type": "tip",
-      "text": "Decorating Richardson 112 trucker hats for clients? Our master punchers calibrate specialized center-out sequencing and seam-bridging underlays for zero-puckering hat sewouts. Explore our dedicated [Cap & Hat Logo Digitizing Services](/services/cap-logo-digitizing)."
+      "text": "Decorating Richardson 112 trucker hats for clients? Our master punchers calibrate specialized center-out sequencing and seam-bridging underlays for zero-puckering hat sewouts. Explore our dedicated Cap & Hat Logo Digitizing Services."
     },
     {
       "type": "h2",
@@ -335,7 +335,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Velora Digitizing prepares cap files with center-out sequencing, seam-bridge underlay and sizing matched to your cap style. Send your artwork, the cap type and the machine format you need through our [cap logo digitizing service](/services/cap-logo-digitizing), or [contact us for a free quote](/contact)."
+      "text": "Velora Digitizing prepares cap files with center-out sequencing, seam-bridge underlay and sizing matched to your cap style. Send your artwork, the cap type and the machine format you need through our cap logo digitizing service, or [contact us for a free quote](/contact)."
     },
     {
       "type": "p",

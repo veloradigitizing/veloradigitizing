@@ -42,7 +42,7 @@ export const post: BlogPost = {
     {
       question: 'What software do I need to digitize embroidery?',
       answer:
-        'Options range from free Ink/Stitch for Inkscape to paid programs such as Hatch, Wilcom and Brother PE-Design. Compare them in our [embroidery digitizing software comparison](/blog/wilcom-vs-hatch-vs-brother-pe-design-embroidery-software) and our [free digitizing software guide](/blog/best-free-embroidery-digitizing-software-inkstitch-guide).',
+        'Options range from free Ink/Stitch for Inkscape to paid programs such as Hatch, Wilcom and Brother PE-Design. Compare them in our [embroidery digitizing software comparison](/blog/wilcom-vs-hatch-vs-brother-pe-design-embroidery-software) and our free digitizing software guide.',
     },
     {
       question: 'How hard is it to digitize embroidery designs?',
@@ -52,7 +52,7 @@ export const post: BlogPost = {
     {
       question: 'How much does it cost to have a logo digitized?',
       answer:
-        'Most digitizing services charge a one-time fee per design. At Velora Digitizing the Basic plan is $6.99 for designs up to 5,000 stitches, which covers most left chest and cap logos, and the Standard plan is $12.99 for up to 15,000 stitches. See the [pricing page](/pricing) for what each plan includes.',
+        'Most digitizing services charge a one-time fee per design. At Velora Digitizing the Basic plan is $6.99 for designs up to 5,000 stitches, which covers most left chest and cap logos, and the Standard plan is $12.99 for up to 15,000 stitches. See the pricing page for what each plan includes.',
     },
     {
       question: 'Can I digitize in Adobe Illustrator?',
@@ -97,7 +97,7 @@ export const post: BlogPost = {
       rows: [
         ['Left chest', 'About 3.5 to 4 inches wide', 'Small text and thin outlines must be simplified; light underlay on knits. See the [left chest placement guide](/blog/left-chest-logo-embroidery-digitizing-guide).'],
         ['Cap front', 'About 2 to 2.25 inches tall', 'Sewn centre out and bottom up on a curved frame; needs its own file. See the [cap digitizing guide](/blog/cap-hat-logo-embroidery-digitizing-guide).'],
-        ['Jacket back', 'About 10 to 12 inches wide', 'Large fills need lighter density and strong underlay to avoid puckering. See the [jacket back guide](/blog/jacket-back-embroidery-digitizing-guide).'],
+        ['Jacket back', 'About 10 to 12 inches wide', 'Large fills need lighter density and strong underlay to avoid puckering. See the jacket back guide.'],
         ['Sleeve or pocket', 'About 3 to 4 inches wide', 'Narrow hooping area; keep the design compact.'],
       ],
     },
@@ -118,14 +118,14 @@ export const post: BlogPost = {
     },
     {
       type: 'p',
-      text: 'Very large solid areas, such as a varsity letter or a jersey number, are often better as fabric than as stitches; see [applique digitizing](/services/applique-digitizing) and [tackle twill](/blog/what-is-tackle-twill).',
+      text: 'Very large solid areas, such as a varsity letter or a jersey number, are often better as fabric than as stitches; see applique digitizing and tackle twill.',
     },
     { type: 'h2', text: 'Step 4: Set Angles, Density and Underlay' },
     {
       type: 'ul',
       items: [
         '**Angles:** vary the stitch angle between neighboring shapes so they catch the light differently and read as separate areas. Avoid running long fills in the direction the fabric stretches.',
-        '**Density:** start from the standard values above and loosen them on thin or stretchy fabric. Thread weight matters too; see the [thread weight guide](/blog/embroidery-thread-weight-guide).',
+        '**Density:** start from the standard values above and loosen them on thin or stretchy fabric. Thread weight matters too; see the thread weight guide.',
         '**Underlay:** the foundation stitches that sew first. An edge run supports satin columns, a zigzag adds loft to wide satin, and a light tatami underlay stabilizes fills. See [embroidery underlay types](/blog/embroidery-underlay-types-explained).',
       ],
     },
@@ -158,7 +158,7 @@ export const post: BlogPost = {
     {
       type: 'ul',
       items: [
-        'Converting an image directly instead of redrawing objects; see [how to convert PNG or JPG to DST](/blog/convert-png-jpg-to-dst-embroidery-file).',
+        'Converting an image directly instead of redrawing objects; see how to convert PNG or JPG to DST.',
         'Text that is too small for thread to form.',
         'Satin columns that are too wide, which loop and snag.',
         'Stacking layers until the design is stiff.',
@@ -175,7 +175,7 @@ export const post: BlogPost = {
     { type: 'h2', text: 'Learn It or Outsource It?' },
     {
       type: 'p',
-      text: 'Learning digitizing is worthwhile if you enjoy design and have time to practice; free software such as Ink/Stitch is enough to start, as shown in our [free digitizing guide](/blog/best-free-embroidery-digitizing-software-inkstitch-guide). If you run a shop, outsourcing complex logos keeps production moving while you learn. See [why US shops outsource digitizing](/blog/why-outsource-embroidery-digitizing-usa-guide), [embroidery digitizing cost](/blog/embroidery-digitizing-cost-pricing-guide) and [how to start an embroidery business](/blog/how-to-start-an-embroidery-business).',
+      text: 'Learning digitizing is worthwhile if you enjoy design and have time to practice; free software such as Ink/Stitch is enough to start, as shown in our [free digitizing guide](/blog/best-free-embroidery-digitizing-software-inkstitch-guide). If you run a shop, outsourcing complex logos keeps production moving while you learn. See why US shops outsource digitizing, [embroidery digitizing cost](/blog/embroidery-digitizing-cost-pricing-guide) and how to start an embroidery business.',
     },
     {
       type: 'p',

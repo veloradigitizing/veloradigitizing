@@ -43,7 +43,7 @@ export const post: BlogPost = {
     },
     {
       "question": "Fill stitch vs satin stitch: when should I use each?",
-      "answer": "Use satin stitch for narrow shapes, borders and lettering, roughly 1 to 7 mm wide. Use fill stitch for wider areas so stitches stay short and secure. See our [satin stitch embroidery guide](/blog/satin-stitch-embroidery-guide)."
+      "answer": "Use satin stitch for narrow shapes, borders and lettering, roughly 1 to 7 mm wide. Use fill stitch for wider areas so stitches stay short and secure. See our satin stitch embroidery guide."
     },
     {
       "question": "What stitch length should a fill stitch use?",
@@ -119,7 +119,7 @@ export const post: BlogPost = {
         "**Brick stitch:** rows of equal stitches offset like bricks for a flat, even fill.",
         "**Seed stitch:** tiny scattered stitches for a light, speckled texture.",
         "**French knots:** clustered knots for a raised, bumpy texture.",
-        "**Chain stitch rows:** lines of [chain stitch](/blog/chain-stitch-embroidery-guide) packed together for a woven look."
+        "**Chain stitch rows:** lines of chain stitch packed together for a woven look."
       ]
     },
     {
@@ -225,7 +225,7 @@ export const post: BlogPost = {
         "**Patterned fills:** fills with built-in textures such as waves or diamonds.",
         "**Gradient fills:** density changes across the shape to fade color.",
         "**Contour fills:** rows follow the shape's outline for a flowing look.",
-        "**Open or light fills:** wider spacing to reduce stitches on delicate fabrics or [leather](/blog/embroidery-on-leather-guide)."
+        "**Open or light fills:** wider spacing to reduce stitches on delicate fabrics or leather."
       ]
     },
     {
@@ -238,7 +238,7 @@ export const post: BlogPost = {
         "Avoid running fill rows along the main stretch of knit fabric; it causes distortion.",
         "Change angles between neighboring shapes so they read as separate areas.",
         "Use 45 degree angles as a safe default on many shapes.",
-        "Follow the natural direction of the subject, such as fur or petals, for realistic designs; see [convert a photo to embroidery](/blog/convert-photo-to-embroidery-guide)."
+        "Follow the natural direction of the subject, such as fur or petals, for realistic designs; see convert a photo to embroidery."
       ]
     },
     {
@@ -264,7 +264,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Need clean fills on a logo? [Send your artwork](/contact) or check [digitizing prices](/pricing). For caps, see [cap logo digitizing](/services/cap-logo-digitizing)."
+      "text": "Need clean fills on a logo? [Send your artwork](/contact) or check [digitizing prices](/pricing). For caps, see cap logo digitizing."
     }
   ]
 };

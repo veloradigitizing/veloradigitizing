@@ -179,7 +179,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "For garment-specific advice see our guides on [polo shirts](/blog/best-polo-shirts-for-embroidery), [beanies](/blog/beanie-embroidery-digitizing-guide) and [caps](/blog/cap-hat-logo-embroidery-digitizing-guide)."
+      "text": "For garment-specific advice see our guides on [polo shirts](/blog/best-polo-shirts-for-embroidery), [beanies](/blog/beanie-embroidery-digitizing-guide) and caps."
     },
     {
       "type": "h2",
@@ -225,11 +225,11 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Very dense areas, stacked layers and tiny satin columns put heavy stress on needles. Fixing the file is often the real solution. See [how to fix puckering and thread breaks](/blog/fix-embroidery-fabric-puckering-and-thread-breaks), [common digitizing mistakes](/blog/common-embroidery-digitizing-mistakes) and [underlay types explained](/blog/embroidery-underlay-types-explained)."
+      "text": "Very dense areas, stacked layers and tiny satin columns put heavy stress on needles. Fixing the file is often the real solution. See [how to fix puckering and thread breaks](/blog/fix-embroidery-fabric-puckering-and-thread-breaks), common digitizing mistakes and underlay types explained."
     },
     {
       "type": "p",
-      "text": "Heavy work such as [3D puff](/services/3d-puff-digitizing) and [cap logos](/services/cap-logo-digitizing) needs files built for those conditions. Check our [digitizing prices](/pricing) or [send your design](/contact) and tell us your fabric and needle setup."
+      "text": "Heavy work such as 3D puff and cap logos needs files built for those conditions. Check our [digitizing prices](/pricing) or [send your design](/contact) and tell us your fabric and needle setup."
     }
   ]
 };

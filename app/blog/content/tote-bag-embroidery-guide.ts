@@ -54,7 +54,7 @@ export const post: BlogPost = {
     {
       question: 'Can I embroider a tote bag that is already lined?',
       answer:
-        'It is harder, because you would stitch through the lining. Open a seam in the lining to reach the outer layer, or use an embroidered patch sewn on afterward. See [iron-on vs sew-on patches](/blog/iron-on-vs-sew-on-patches).',
+        'It is harder, because you would stitch through the lining. Open a seam in the lining to reach the outer layer, or use an embroidered patch sewn on afterward. See iron-on vs sew-on patches.',
     },
   ],
   content: [
@@ -161,12 +161,12 @@ export const post: BlogPost = {
     { type: 'h2', text: 'Can You Embroider a Tote by Hand?' },
     {
       type: 'p',
-      text: 'Yes. Canvas is a good surface for hand embroidery: use a 6 or 8 inch hoop on the front panel only, 3 to 6 strands of cotton floss and a sharp crewel needle. Back stitch, satin stitch and chain stitch all hold up well on a bag that gets handled every day. See [chain stitch embroidery](/blog/chain-stitch-embroidery-guide) for an outline stitch that looks good on canvas.',
+      text: 'Yes. Canvas is a good surface for hand embroidery: use a 6 or 8 inch hoop on the front panel only, 3 to 6 strands of cotton floss and a sharp crewel needle. Back stitch, satin stitch and chain stitch all hold up well on a bag that gets handled every day. See chain stitch embroidery for an outline stitch that looks good on canvas.',
     },
     { type: 'h2', text: 'Selling Embroidered Tote Bags' },
     {
       type: 'p',
-      text: 'Totes are a popular product for small businesses, markets and corporate gifts. Compare costs in [how much embroidery costs](/blog/how-much-does-embroidery-cost), and for large color graphics see [embroidery vs screen printing](/blog/embroidery-vs-screen-printing). For bulk orders, a patch can be faster than direct embroidery; see [how to make embroidered patches](/blog/how-to-make-embroidered-patches).',
+      text: 'Totes are a popular product for small businesses, markets and corporate gifts. Compare costs in [how much embroidery costs](/blog/how-much-does-embroidery-cost), and for large color graphics see embroidery vs screen printing. For bulk orders, a patch can be faster than direct embroidery; see how to make embroidered patches.',
     },
     {
       type: 'p',

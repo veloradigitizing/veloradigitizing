@@ -43,7 +43,7 @@ export const post: BlogPost = {
     },
     {
       "question": "What size should a logo be on a polo shirt?",
-      "answer": "A left chest logo on a polo is usually about 3 to 4 inches wide, with the center placed roughly 7 to 9 inches below the shoulder seam. Our [left chest placement guide](/blog/left-chest-logo-embroidery-digitizing-guide) shows how to measure it."
+      "answer": "A left chest logo on a polo is usually about 3 to 4 inches wide, with the center placed roughly 7 to 9 inches below the shoulder seam. Our left chest placement guide shows how to measure it."
     },
     {
       "question": "Do I need a different embroidery file for different polos?",
@@ -272,7 +272,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "For exact measurements by garment size, see the [left chest placement guide](/blog/left-chest-logo-embroidery-digitizing-guide)."
+      "text": "For exact measurements by garment size, see the left chest placement guide."
     },
     {
       "type": "h2",
@@ -288,7 +288,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "If you already see ripples around your logo, read [how to fix embroidery puckering and thread breaks](/blog/fix-embroidery-fabric-puckering-and-thread-breaks). Many fixes start with the stitch file, not the machine."
+      "text": "If you already see ripples around your logo, read how to fix embroidery puckering and thread breaks. Many fixes start with the stitch file, not the machine."
     },
     {
       "type": "h2",

@@ -193,7 +193,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Velora's revision policy is tied to the plan: 1 free revision on Basic, 3 on Standard and unlimited on Rush. The plan details are on the [pricing page](/pricing)."
+      "text": "Velora's revision policy is tied to the plan: 1 free revision on Basic, 3 on Standard and unlimited on Rush. The plan details are on the pricing page."
     },
     {
       "type": "h2",
@@ -280,7 +280,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Velora Digitizing prices every design by stitch count on three flat plans, with the machine formats and revision allowance listed up front on the [pricing page](/pricing). Browse the [digitizing services](/services) to pick the right file for your placement, or send your artwork through the [contact page](/contact) for a free quote with the stitch count included."
+      "text": "Velora Digitizing prices every design by stitch count on three flat plans, with the machine formats and revision allowance listed up front on the pricing page. Browse the digitizing services to pick the right file for your placement, or send your artwork through the [contact page](/contact) for a free quote with the stitch count included."
     },
     {
       "type": "p",

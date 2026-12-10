@@ -34,11 +34,11 @@ export const post: BlogPost = {
     },
     {
       "question": "Where should embroidery go on a shirt?",
-      "answer": "The left chest is the most common spot, about 7 to 9 inches below the shoulder seam and centered between the placket line and side seam. Other options are center chest, upper back, sleeve and hem. See our [left chest placement guide](/blog/left-chest-logo-embroidery-digitizing-guide)."
+      "answer": "The left chest is the most common spot, about 7 to 9 inches below the shoulder seam and centered between the placket line and side seam. Other options are center chest, upper back, sleeve and hem. See our left chest placement guide."
     },
     {
       "question": "How much does it cost to embroider a shirt?",
-      "answer": "For a small left chest logo, many shops charge roughly $5 to $15 per shirt for the embroidery, plus the shirt and a one-time digitizing fee. Larger designs and small quantities cost more. See [how much embroidery costs](/blog/how-much-does-embroidery-cost)."
+      "answer": "For a small left chest logo, many shops charge roughly $5 to $15 per shirt for the embroidery, plus the shirt and a one-time digitizing fee. Larger designs and small quantities cost more. See how much embroidery costs."
     },
     {
       "question": "Can I embroider a shirt by hand?",
@@ -172,7 +172,7 @@ export const post: BlogPost = {
         "Print or draw the design on a stick-and-stitch (wash-away) stabilizer and stick it on the shirt.",
         "Place a lightweight stabilizer inside the shirt behind the design.",
         "Hoop gently with a hand embroidery hoop.",
-        "Use 2 to 3 strands of floss and simple stitches: backstitch for lines, [satin stitch](/blog/satin-stitch-embroidery-guide) for small shapes, [chain stitch](/blog/chain-stitch-embroidery-guide) for bold lines.",
+        "Use 2 to 3 strands of floss and simple stitches: backstitch for lines, satin stitch for small shapes, chain stitch for bold lines.",
         "Rinse away the stabilizer and let the shirt dry flat."
       ]
     },
@@ -195,11 +195,11 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "For a small left chest logo, shops often charge roughly $5 to $15 per shirt for embroidery, plus the shirt and a one-time digitizing fee for the logo. See [how much embroidery costs](/blog/how-much-does-embroidery-cost). For large color graphics on many T-shirts, screen printing can be cheaper; see [embroidery vs screen printing](/blog/embroidery-vs-screen-printing)."
+      "text": "For a small left chest logo, shops often charge roughly $5 to $15 per shirt for embroidery, plus the shirt and a one-time digitizing fee for the logo. See [how much embroidery costs](/blog/how-much-does-embroidery-cost). For large color graphics on many T-shirts, screen printing can be cheaper; see embroidery vs screen printing."
     },
     {
       "type": "p",
-      "text": "Need a T-shirt-friendly file? [Send your logo](/contact) or see [digitizing prices](/pricing). Choose lettering that stays readable on knits with [best fonts for embroidery](/blog/best-fonts-for-embroidery)."
+      "text": "Need a T-shirt-friendly file? [Send your logo](/contact) or see [digitizing prices](/pricing). Choose lettering that stays readable on knits with best fonts for embroidery."
     }
   ]
 };
