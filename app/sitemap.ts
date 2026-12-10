@@ -21,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/services`,
-      lastModified: new Date("2026-11-11"),
+      lastModified: new Date("2026-11-22"),
       changeFrequency: "weekly",
       priority: 0.95,
     },
@@ -33,19 +33,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/services/applique-digitizing`,
-      lastModified: new Date("2026-11-11"),
+      lastModified: new Date("2026-11-22"),
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/services/3d-puff-digitizing`,
-      lastModified: new Date("2026-11-11"),
+      lastModified: new Date("2026-11-22"),
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/services/cap-logo-digitizing`,
-      lastModified: new Date("2026-11-11"),
+      lastModified: new Date("2026-11-26"),
       changeFrequency: "weekly",
       priority: 0.9,
     },
@@ -57,7 +57,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/patches`,
-      lastModified: new Date("2026-11-11"),
+      lastModified: new Date("2026-11-22"),
       changeFrequency: "weekly",
       priority: 0.9,
     },
