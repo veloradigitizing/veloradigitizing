@@ -2,20 +2,20 @@ import type { BlogPost } from '../types';
 
 export const post: BlogPost = {
   "slug": "what-is-tackle-twill",
-  "title": "Tackle Twill vs Embroidery: What Tackle Twill Is and When to Use It",
-  "metaTitle": "Tackle Twill vs Embroidery: Differences & When to Use",
-  "description": "Tackle twill vs embroidery: how twill applique lettering compares on stitch count, feel, cost and detail, what tackle twill is, and when to choose each one.",
-  "excerpt": "Tackle twill is the stitched fabric lettering on jerseys and varsity hoodies. Here is how it compares with embroidery, how it is made and when each is the better choice.",
+  "title": "What Is Tackle Twill? Tackle Twill vs Embroidery and When to Use It",
+  "metaTitle": "What Is Tackle Twill? vs Embroidery & When to Use It",
+  "description": "What is tackle twill? The fabric lettering on jerseys and varsity wear, how it is made, how it compares with embroidery on cost and feel, and when to use each.",
+  "excerpt": "Tackle twill is the stitched fabric lettering on jerseys and varsity hoodies. What it is, how it is made, how it compares with embroidery and when each is the better choice.",
   "category": "Guides",
   "tags": [
-    "tackle twill vs embroidery",
-    "what is tackle twill",
     "tackle twill",
+    "what is tackle twill",
+    "tackle twill vs embroidery",
     "tackle twill applique",
     "tackle twill lettering"
   ],
   "publishedAt": "2026-11-07",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-11",
   "readTime": 8,
   "image": "/images/blog/what-is-tackle-twill.webp",
   "imagePrompt": "Close-up of a sports jersey with two-color stitched tackle twill numbers and letters, zigzag satin borders visible, 16:9.",
@@ -53,7 +53,7 @@ export const post: BlogPost = {
   "content": [
     {
       "type": "p",
-      "text": "**Tackle twill vs embroidery** comes down to what fills the letter. Tackle twill covers it with a cut piece of fabric held down by a stitched border, while embroidery fills it entirely with thread. Twill is lighter, more flexible and usually cheaper on letters and numbers about 2 inches and larger; embroidery is better for small logos and fine text."
+      "text": "**Tackle twill** is cut twill fabric, usually polyester, stitched onto a garment with a satin or zigzag border; it is the lettering and numbering on most sports jerseys and varsity wear. Compared with embroidery, tackle twill covers the letter with fabric held down by a stitched border, while embroidery fills it entirely with thread. Twill is lighter, more flexible and usually cheaper on letters and numbers about 2 inches and larger; embroidery is better for small logos and fine text."
     },
     {
       "type": "p",

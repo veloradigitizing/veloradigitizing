@@ -2,20 +2,20 @@ import type { BlogPost } from '../types';
 
 export const post: BlogPost = {
   "slug": "satin-stitch-embroidery-guide",
-  "title": "Satin Stitch Width in Machine Embroidery: Settings, Limits and Hand Satin Stitch",
-  "metaTitle": "Satin Stitch Width in Machine Embroidery (Chart)",
-  "description": "Satin stitch width in machine embroidery: the 1 to 7 mm working range, settings by column width, when to switch to fill, plus how to satin stitch by hand.",
-  "excerpt": "How wide can a satin stitch be? The machine column widths that stay crisp, the settings for each width, when to split or switch to fill, and how to sew satin stitch by hand.",
+  "title": "Satin Stitch Embroidery: Hand and Machine Guide, Width Chart and Settings",
+  "metaTitle": "Satin Stitch Embroidery: Hand & Machine Guide + Width Chart",
+  "description": "Satin stitch embroidery by hand and by machine: how to sew it, variations, the 1 to 7 mm machine width range, settings by width and fixes for gaps.",
+  "excerpt": "How satin stitch embroidery works by hand and by machine, the column widths that stay crisp, the settings for each width and how to fix gaps.",
   "category": "Guides",
   "tags": [
+    "satin stitch embroidery",
     "satin stitch width machine embroidery",
     "machine satin stitch width",
-    "satin stitch embroidery",
     "how to satin stitch embroidery",
     "satin embroidery stitches"
   ],
   "publishedAt": "2026-11-07",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-11",
   "readTime": 10,
   "image": "/images/blog/satin-stitch-embroidery-guide.webp",
   "imagePrompt": "Macro close-up of glossy satin stitch embroidery columns forming smooth letters and a leaf shape on navy twill, showing parallel thread texture, 16:9.",
@@ -57,7 +57,7 @@ export const post: BlogPost = {
   "content": [
     {
       "type": "p",
-      "text": "In machine embroidery, **satin stitch width** works best between about 1 and 7 mm. Below about 1 mm a satin column sinks into the fabric, so use a run or bean stitch instead; above about 7 to 8 mm the long stitches snag and loosen, so split the satin or switch to a fill stitch. **Satin stitch embroidery** covers a shape with straight, closely spaced stitches laid side by side, so the thread forms a smooth, glossy surface, whether it is sewn by machine or by hand."
+      "text": "**Satin stitch embroidery** covers a shape with straight, closely spaced stitches laid side by side, so the thread forms a smooth, glossy surface, whether it is sewn by machine or by hand. In machine embroidery, **satin stitch width** works best between about 1 and 7 mm. Below about 1 mm a satin column sinks into the fabric, so use a run or bean stitch instead; above about 7 to 8 mm the long stitches snag and loosen, so split the satin or switch to a fill stitch."
     },
     {
       "type": "p",

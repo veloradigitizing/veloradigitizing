@@ -9,7 +9,6 @@ export const post: BlogPost = {
   "category": "Tutorials",
   "tags": [
     "how to applique with embroidery machine",
-    "applique embroidery",
     "machine embroidery applique",
     "how to machine embroidery applique",
     "applique with brother embroidery machine",

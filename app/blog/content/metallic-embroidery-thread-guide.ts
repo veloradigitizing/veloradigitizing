@@ -2,20 +2,20 @@ import type { BlogPost } from '../types';
 
 export const post: BlogPost = {
   "slug": "metallic-embroidery-thread-guide",
-  "title": "Metallic Thread Keeps Breaking on Your Embroidery Machine? Causes, Settings and Fixes",
-  "metaTitle": "Metallic Thread Keeps Breaking? Embroidery Machine Fixes",
-  "description": "Metallic thread keeps breaking on your embroidery machine? Fix it with the right needle, tension, speed and thread stand, plus a settings table and fix chart.",
-  "excerpt": "Metallic thread adds shine, but it breaks and shreds easily. Here is why it keeps breaking and the needle, tension, speed and digitizing setup that stops it.",
+  "title": "Metallic Embroidery Thread: Types, Machine Settings and Why It Keeps Breaking",
+  "metaTitle": "Metallic Embroidery Thread: Settings & Stop Breaks",
+  "description": "Metallic embroidery thread guide: thread types, needle, tension and speed settings, digitizing tips, and why metallic thread keeps breaking.",
+  "excerpt": "Metallic thread adds shine but breaks and shreds easily. The thread types, the needle, tension and speed settings that work, and fixes when it keeps breaking.",
   "category": "Guides",
   "tags": [
-    "metallic thread keeps breaking embroidery machine",
     "metallic embroidery thread",
+    "metallic thread keeps breaking embroidery machine",
     "embroidery with metallic thread",
     "metallic thread embroidery",
     "needle for metallic thread"
   ],
   "publishedAt": "2026-11-10",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-11",
   "readTime": 8,
   "image": "/images/blog/metallic-embroidery-thread-guide.webp",
   "imagePrompt": "Gold and silver metallic embroidery thread cones next to a black cap with a shiny metallic embroidered emblem, sparkling highlights, 16:9.",
@@ -53,7 +53,7 @@ export const post: BlogPost = {
   "content": [
     {
       "type": "p",
-      "text": "If **metallic thread keeps breaking on your embroidery machine**, the cause is almost always one of five things: a needle eye that is too small, top tension that is too tight, too much speed, thread twisting as it leaves the spool, or a design that is too dense. Metallic embroidery thread is weaker and stiffer than polyester, so to stitch with it reliably, use a metallic needle (80/12 or 90/14), lower the top tension, slow the machine down, let the thread feed from a stand so it does not twist, and use a design with lighter density and satin columns rather than heavy fills."
+      "text": "**Metallic embroidery thread** gives logos, lettering and accents a metal shine; most of it is a metallic foil wrapped around a core thread, which makes it weaker and stiffer than polyester. If **metallic thread keeps breaking on your embroidery machine**, the cause is almost always one of five things: a needle eye that is too small, top tension that is too tight, too much speed, thread twisting as it leaves the spool, or a design that is too dense. Metallic embroidery thread is weaker and stiffer than polyester, so to stitch with it reliably, use a metallic needle (80/12 or 90/14), lower the top tension, slow the machine down, let the thread feed from a stand so it does not twist, and use a design with lighter density and satin columns rather than heavy fills."
     },
     {
       "type": "p",

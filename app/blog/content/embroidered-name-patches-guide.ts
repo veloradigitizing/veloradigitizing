@@ -2,20 +2,20 @@ import type { BlogPost } from '../types';
 
 export const post: BlogPost = {
   "slug": "embroidered-name-patches-guide",
-  "title": "What Size Should an Embroidered Name Patch Be? Sizes, Fonts and Backings",
-  "metaTitle": "What Size Should an Embroidered Name Patch Be?",
-  "description": "What size should an embroidered name patch be? Standard sizes by shape, how many letters fit, placement on work shirts, plus fonts, borders and backings.",
-  "excerpt": "Most name patches are about 3.5 x 2 inches, but the right size depends on the shirt and the longest name. Sizes, letter counts, fonts and backings in one place.",
+  "title": "Embroidered Name Patches: Sizes, Fonts, Borders and Backings",
+  "metaTitle": "Embroidered Name Patches: Sizes, Fonts & Backings",
+  "description": "Embroidered name patches for work shirts and uniforms: standard sizes by shape, how many letters fit, placement, fonts, borders and sew-on vs iron-on backings.",
+  "excerpt": "Most embroidered name patches are about 3.5 x 2 inches, but the right size depends on the shirt and the longest name. Sizes, letter counts, fonts and backings in one place.",
   "category": "Guides",
   "tags": [
-    "what size should an embroidered name patch be",
     "embroidered name patches",
+    "what size should an embroidered name patch be",
     "custom embroidered name patches",
     "name tag patches for work shirts",
     "uniform name patches"
   ],
   "publishedAt": "2026-11-13",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-11",
   "readTime": 9,
   "image": "/images/blog/embroidered-name-patches-guide.webp",
   "imagePrompt": "Oval embroidered name patches with generic first names in script on white twill with red borders, one sewn on a gray work shirt, 16:9.",
@@ -53,7 +53,7 @@ export const post: BlogPost = {
   "content": [
     {
       "type": "p",
-      "text": "An **embroidered name patch** should usually be about 3.5 x 2 inches on a standard work shirt, with a smaller 3 x 1.75 inch oval for women's cuts and small shirts, or a 3.5 to 5 x 1 inch name tape for tactical and security uniforms. Pick the size from your longest name so the letters stay at least about 5 mm tall. For uniforms that are washed often, choose sew-on backing (or iron-on plus stitching) and a satin or merrowed border."
+      "text": "**Embroidered name patches** are small stitched patches, usually oval or rectangular, that show a name on a uniform, work shirt or jacket. A standard name patch is about 3.5 x 2 inches on a standard work shirt, with a smaller 3 x 1.75 inch oval for women's cuts and small shirts, or a 3.5 to 5 x 1 inch name tape for tactical and security uniforms. Pick the size from your longest name so the letters stay at least about 5 mm tall. For uniforms that are washed often, choose sew-on backing (or iron-on plus stitching) and a satin or merrowed border."
     },
     {
       "type": "p",

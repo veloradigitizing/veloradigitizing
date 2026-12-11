@@ -2,21 +2,21 @@ import type { BlogPost } from '../types';
 
 export const post: BlogPost = {
   "slug": "embroidery-thread-weight-guide",
-  "title": "40 wt vs 60 wt Embroidery Thread: Weight Chart, Needles and When to Use Each",
-  "metaTitle": "40 wt vs 60 wt Embroidery Thread: Chart & Uses",
-  "description": "40 wt vs 60 wt embroidery thread compared: thickness, needle size, smallest clean text and density, plus a 30 to 60 wt chart and polyester vs rayon.",
-  "excerpt": "40 wt is the embroidery standard and 60 wt is the fine thread for tiny text. Here is how they differ, which needle each needs and when a file has to be redone.",
+  "title": "Embroidery Thread Weight: Chart, 40 wt vs 60 wt and When to Use Each",
+  "metaTitle": "Embroidery Thread Weight Chart: 40 wt vs 60 wt",
+  "description": "Embroidery thread weight explained: how the numbers work, a 30 to 60 wt chart, 40 wt vs 60 wt compared by thickness, needle and text size, polyester vs rayon.",
+  "excerpt": "How embroidery thread weight numbers work, why 40 wt is the standard and 60 wt is for tiny text, which needle each needs and when a file has to be redone.",
   "category": "Guides",
   "tags": [
-    "40 wt vs 60 wt embroidery thread",
     "embroidery thread weight",
+    "40 wt vs 60 wt embroidery thread",
     "40 weight embroidery thread",
     "60 weight embroidery thread",
     "embroidery thread weight chart",
     "polyester vs rayon embroidery thread"
   ],
   "publishedAt": "2026-11-07",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-11",
   "readTime": 9,
   "image": "/images/blog/embroidery-thread-weight-guide.webp",
   "imagePrompt": "Rows of colorful polyester embroidery thread cones with a close-up of thick and fine thread side by side, soft light, 16:9.",
@@ -54,7 +54,7 @@ export const post: BlogPost = {
   "content": [
     {
       "type": "p",
-      "text": "**40 wt vs 60 wt embroidery thread** comes down to thickness. 40 wt is the standard medium thread that almost every stitch file is digitized for, and 60 wt is roughly a third finer, so it keeps very small text and fine outlines open. In thread weight numbering a higher number means a thinner thread, and 30 wt is heavier still for bold fills. The weight you choose also changes the right needle size and the stitch density your file needs."
+      "text": "**Embroidery thread weight** tells you how thick a thread is, and a higher number means a thinner thread: 30 wt is heavy, 40 wt is the standard that almost every stitch file is digitized for, and 60 wt is roughly a third finer, so it keeps very small text and fine outlines open. **40 wt vs 60 wt** is the choice most shops face, and the weight you choose also changes the right needle size and the stitch density your file needs."
     },
     {
       "type": "p",

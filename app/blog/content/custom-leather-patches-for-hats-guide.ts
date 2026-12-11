@@ -2,21 +2,21 @@ import type { BlogPost } from '../types';
 
 export const post: BlogPost = {
   "slug": "custom-leather-patches-for-hats-guide",
-  "title": "How to Put a Leather Patch on a Hat: Heat Press Settings, Sizes and Artwork",
-  "metaTitle": "How to Put a Leather Patch on a Hat (Heat Press)",
-  "description": "How to put a leather patch on a hat: heat press temperature, time and pressure, patch sizes for trucker caps, faux vs genuine leather and laser artwork.",
-  "excerpt": "Leather patch hats are simple to make once the settings are right. Here are heat press settings, patch sizes for common caps, material choices and how to prepare laser-ready artwork.",
+  "title": "Custom Leather Patches for Hats: Sizes, Heat Press Settings and Artwork",
+  "metaTitle": "Custom Leather Patches for Hats: Sizes & Heat Press",
+  "description": "Custom leather patches for hats: sizes for trucker and dad caps, faux vs genuine leather, laser artwork, and how to put a leather patch on a hat.",
+  "excerpt": "Leather patch hats are simple once the settings are right. Patch sizes for common caps, material choices, laser-ready artwork and heat press settings.",
   "category": "Patches",
   "tags": [
+    "custom leather patches for hats",
     "how to put a leather patch on a hat",
     "how to heat press leather patch on hat",
     "leather patch hat size",
-    "custom leather patches for hats",
     "faux leather vs genuine leather patches",
     "laser engraved leather patches"
   ],
   "publishedAt": "2026-10-25",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "readTime": 9,
   "image": "/images/blog/custom-leather-patches-for-hats-guide.webp",
   "imagePrompt": "Macro top-down shot of a custom laser engraved tan leather patch with crisp debossed outdoor mountain logo on a charcoal Richardson trucker hat, rustic leather grain, 16:9.",
@@ -58,7 +58,7 @@ export const post: BlogPost = {
   "content": [
     {
       "type": "p",
-      "text": "**To put a leather patch on a hat, heat press an adhesive-backed patch with a curved hat press at about 280 F on top (about 320 F on the lower platen if yours is heated), medium pressure, for 15 to 30 seconds, then let the hat cool before handling.** Pre-press the cap first to remove moisture, cover the patch with a Teflon sheet or silicone pad, and stitch around the edge if the hat will see sweat, rain or work wear. Always start with your patch supplier's settings and test one hat. To stitch a logo straight onto leather instead of using a patch, see [embroidery on leather](/blog/embroidery-on-leather-guide)."
+      "text": "**Custom leather patches for hats** are leather or faux leather pieces, usually laser engraved with a logo, that are heat pressed or stitched onto a cap front, most often on trucker and dad hats. **To put a leather patch on a hat, heat press an adhesive-backed patch with a curved hat press at about 280 F on top (about 320 F on the lower platen if yours is heated), medium pressure, for 15 to 30 seconds, then let the hat cool before handling.** Pre-press the cap first to remove moisture, cover the patch with a Teflon sheet or silicone pad, and stitch around the edge if the hat will see sweat, rain or work wear. Always start with your patch supplier's settings and test one hat. To stitch a logo straight onto leather instead of using a patch, see [embroidery on leather](/blog/embroidery-on-leather-guide)."
     },
     {
       "type": "p",

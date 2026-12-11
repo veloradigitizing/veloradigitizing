@@ -2,20 +2,20 @@ import type { BlogPost } from '../types';
 
 export const post: BlogPost = {
   "slug": "best-fonts-for-embroidery",
-  "title": "Best Fonts for Small Embroidery Names (Plus Block, Script and Monogram Fonts)",
-  "metaTitle": "Best Fonts for Small Embroidery Names & Lettering",
-  "description": "Best fonts for small embroidery names: which block and script styles stay readable from 5 to 12 mm, a minimum letter size chart, and fonts for caps and towels.",
-  "excerpt": "Small names are where fonts fail first. Here are the font styles that stay readable at small sizes, the minimum letter heights to use, and what to pick for caps and towels.",
+  "title": "Best Fonts for Embroidery: Block, Script and Small Name Fonts That Stitch Clean",
+  "metaTitle": "Best Fonts for Embroidery: Names, Script & Small Text",
+  "description": "The best fonts for embroidery by style: block, script and monogram fonts that stitch clean, a minimum letter size chart, and the best fonts for small names.",
+  "excerpt": "Which fonts stitch clean in embroidery, which fail, the minimum letter heights to use, and what to pick for names, caps and towels.",
   "category": "Guides",
   "tags": [
-    "best fonts for small embroidery names",
     "best fonts for embroidery",
+    "best fonts for small embroidery names",
     "best fonts for embroidery names",
     "best cursive font for embroidery",
     "embroidery lettering"
   ],
   "publishedAt": "2026-11-07",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-11",
   "readTime": 10,
   "image": "/images/blog/best-fonts-for-embroidery.webp",
   "imagePrompt": "Flat lay of machine-embroidered lettering samples in block, sans-serif and script styles on navy, white and gray fabric swatches with thread spools, soft daylight, 16:9.",
@@ -53,7 +53,7 @@ export const post: BlogPost = {
   "content": [
     {
       "type": "p",
-      "text": "The **best fonts for small embroidery names** are simple block or sans-serif fonts with even, fairly thick strokes and open letter shapes, stitched at least about 5 mm tall in capitals. Bold scripts also work for names, but only from about 12 mm tall, because their joins and loops close up below that. Thin serifs, hairline scripts and condensed fonts are the ones that usually fail."
+      "text": "The **best fonts for embroidery** are simple block or sans-serif fonts with even, fairly thick strokes and open letter shapes, plus bold scripts for names. For small names, stitch block capitals at least about 5 mm tall; bold scripts work only from about 12 mm tall, because their joins and loops close up below that. Thin serifs, hairline scripts and condensed fonts are the ones that usually fail."
     },
     {
       "type": "p",

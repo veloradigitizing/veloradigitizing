@@ -2,12 +2,13 @@ import type { BlogPost } from '../types';
 
 export const post: BlogPost = {
   "slug": "3d-puff-embroidery-digitizing-guide",
-  "title": "3D Puff Embroidery Digitizing: Settings, Foam and Cap Sequencing Guide",
-  "metaTitle": "3D Puff Embroidery Digitizing: Settings & Foam Guide",
-  "description": "How to digitize 3D puff embroidery: satin only, 0.16-0.20 mm spacing, no underlay, end caps. Foam thickness guide (2, 3 and 6 mm) and Hatch and Wilcom settings.",
-  "excerpt": "The exact 3D puff digitizing rules: satin-only columns, 0.16-0.20 mm spacing, a single centre run instead of underlay, end caps, foam thickness and centre-out cap sequencing.",
+  "title": "3D Puff Embroidery: How It Works, Digitizing Settings, Foam and Caps",
+  "metaTitle": "3D Puff Embroidery: Digitizing Settings, Foam & Caps",
+  "description": "3D puff embroidery explained: how foam creates raised stitching, the digitizing rules (satin only, 0.16-0.20 mm spacing, end caps), foam thickness and caps.",
+  "excerpt": "How 3D puff embroidery works and the exact digitizing rules: satin-only columns, 0.16-0.20 mm spacing, a centre run instead of underlay, end caps, foam and cap sequencing.",
   "category": "Techniques",
   "tags": [
+    "3d puff embroidery",
     "3d puff embroidery digitizing",
     "how to digitize 3d puff embroidery hatch",
     "3d puff digitizing wilcom",
@@ -18,7 +19,7 @@ export const post: BlogPost = {
     "3d puff embroidery fonts"
   ],
   "publishedAt": "2026-08-23",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-11",
   "readTime": 13,
   "image": "/images/blog/3d-puff-embroidery-digitizing-guide.webp",
   "imagePrompt": "Extreme macro photography of a navy structured snapback cap with vibrant raised 3D puff white satin embroidery stitching over 3mm high-density EVA foam, clean capped edges with zero foam peeking through, sharp lighting showing tactile 3D relief, 16:9.",
@@ -72,7 +73,7 @@ export const post: BlogPost = {
   "content": [
     {
       "type": "p",
-      "text": "**3D puff embroidery digitizing** follows a small set of rules that differ from flat embroidery: satin columns only, roughly 3 mm minimum width and about 7-12 mm maximum before a column is split, stitch spacing tightened to about **0.16-0.20 mm**, no heavy underlay (a single centre run of about 4 mm stitch length holds the foam instead), end caps and perforation lines so the excess foam tears away cleanly, thread colour matched to the foam, and foam of 2 mm for most caps or 3 mm for heavy lettering."
+      "text": "**3D puff embroidery** stitches dense satin columns over a sheet of foam so the design stands raised off the garment; the needle perforates the foam along the edges and the excess tears away. It is most popular on cap fronts. **3D puff embroidery digitizing** follows a small set of rules that differ from flat embroidery: satin columns only, roughly 3 mm minimum width and about 7-12 mm maximum before a column is split, stitch spacing tightened to about **0.16-0.20 mm**, no heavy underlay (a single centre run of about 4 mm stitch length holds the foam instead), end caps and perforation lines so the excess foam tears away cleanly, thread colour matched to the foam, and foam of 2 mm for most caps or 3 mm for heavy lettering."
     },
     {
       "type": "p",

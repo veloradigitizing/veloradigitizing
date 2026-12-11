@@ -2,12 +2,13 @@ import type { BlogPost } from '../types';
 
 export const post: BlogPost = {
   "slug": "applique-embroidery-digitizing-guide",
-  "title": "Applique Digitizing Guide: Placement, Tackdown, Border and Cut Files",
-  "metaTitle": "Applique Digitizing Guide: Placement, Tackdown & Border",
-  "description": "How to digitize applique in three layers: placement run, fabric stop, tackdown, trim, then a 3.5-5 mm satin border. Plus reverse applique and cut files.",
-  "excerpt": "The applique digitizing sequence explained: placement line, fabric stop, tackdown, trim and cover border, with width tables, reverse and puff applique, in-hoop vs pre-cut and software options.",
+  "title": "Applique Embroidery: What It Is and How Applique Is Digitized",
+  "metaTitle": "Applique Embroidery: What It Is & How It's Digitized",
+  "description": "Applique embroidery explained: fabric pieces stitched onto a garment, the placement-tackdown-border sequence, border widths, styles and how it is digitized.",
+  "excerpt": "What applique embroidery is, where it beats a solid stitch fill, and how an applique file is digitized: placement line, tackdown, trim and satin border.",
   "category": "Techniques",
   "tags": [
+    "applique embroidery",
     "applique digitizing",
     "applique digitizing tutorial",
     "applique digitizing software",
@@ -18,7 +19,7 @@ export const post: BlogPost = {
     "how to digitize applique"
   ],
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-12-11",
   "readTime": 10,
   "image": "/images/blog/applique-embroidery-digitizing-guide.webp",
   "imagePrompt": "Close-up of a vintage heather grey collegiate sweatshirt with red tackle twill appliqué lettering outlined with heavy navy satin embroidery borders, sharp focus, 16:9.",
@@ -56,7 +57,7 @@ export const post: BlogPost = {
   "content": [
     {
       "type": "p",
-      "text": "**Applique digitizing** builds an embroidery file in three stitch layers separated by machine stops: a **placement line** (a single run stitch that shows where the fabric goes), a **fabric stop**, a **tackdown** (zigzag, E-stitch or double run) that fixes the fabric to the garment, a trim if you cut in the hoop, and finally a **cover border**, usually a satin column of about 3.5-5 mm or a decorative stitch, that seals the raw edge."
+      "text": "**Applique embroidery** stitches a piece of fabric onto a garment and finishes its edge with an embroidered border, so fabric rather than thread fills the shape. It is used for varsity letters, team numbers and large logos because it is lighter and needs far fewer stitches than a solid fill. **Applique digitizing** builds an embroidery file in three stitch layers separated by machine stops: a **placement line** (a single run stitch that shows where the fabric goes), a **fabric stop**, a **tackdown** (zigzag, E-stitch or double run) that fixes the fabric to the garment, a trim if you cut in the hoop, and finally a **cover border**, usually a satin column of about 3.5-5 mm or a decorative stitch, that seals the raw edge."
     },
     {
       "type": "p",
