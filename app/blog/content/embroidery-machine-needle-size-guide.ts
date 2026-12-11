@@ -53,7 +53,7 @@ export const post: BlogPost = {
   "content": [
     {
       "type": "p",
-      "text": "**Machine embroidery needles** are made for high-speed stitching, with a larger eye and a protective scarf that keeps thread from shredding. The standard size is 75/11 for 40 weight thread. Go smaller (65/9 or 70/10) for fine fabrics and fine thread, and larger (80/12 or 90/14) for caps, heavy fabric, metallic or thick thread. Pick a ballpoint for knits and a sharp point for wovens."
+      "text": "**Machine embroidery needles** are made for high-speed stitching, with a larger eye and a protective scarf that keeps thread from shredding. The standard size is 75/11 for 40 weight thread. Go smaller (65/9 or 70/10) for fine fabrics and fine thread, and larger (80/12 or 90/14) for caps, heavy fabric, metallic or thick thread. Pick a ballpoint for knits and a sharp point for wovens. For metallic thread, pair a larger-eye needle with the settings in our [metallic embroidery thread guide](/blog/metallic-embroidery-thread-guide)."
     },
     {
       "type": "p",

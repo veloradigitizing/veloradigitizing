@@ -215,7 +215,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Names appear on towels, [baby blankets](/blog/baby-blanket-embroidery-guide), team jackets and workwear. The fabric decides the font:"
+      "text": "Names appear on towels, baby blankets, team jackets and workwear. The fabric decides the font:"
     },
     {
       "type": "ul",

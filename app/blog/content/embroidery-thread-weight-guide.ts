@@ -128,7 +128,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "As a point of reference, standard 40 wt polyester embroidery thread is usually a two-ply 120 denier thread, and 60 wt is usually a two-ply 75 denier thread. That is roughly a third less fiber in the 60 wt, which is why it holds small letters open and why a 40 wt file looks thin when it is sewn in 60 wt."
+      "text": "As a point of reference, standard 40 wt polyester embroidery thread is usually a two-ply 120 denier thread, and 60 wt is usually a two-ply 75 denier thread. That is roughly a third less fiber in the 60 wt, which is why it holds small letters open and why a 40 wt file looks thin when it is sewn in 60 wt. Metallic thread needs its own settings; see the [metallic embroidery thread guide](/blog/metallic-embroidery-thread-guide)."
     },
     {
       "type": "tip",

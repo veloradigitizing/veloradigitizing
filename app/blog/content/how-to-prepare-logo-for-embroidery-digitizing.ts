@@ -190,7 +190,7 @@ export const post: BlogPost = {
         "**Left chest (polo, T-shirt, jacket):** about 3 to 4 inches wide; see the [left chest placement guide](/blog/left-chest-logo-embroidery-digitizing-guide).",
         "**Structured cap front:** about 2 to 2.25 inches tall and up to about 4 to 4.5 inches wide; see the [hat logo size guide](/blog/cap-hat-logo-embroidery-digitizing-guide).",
         "**Beanie cuff:** about 2 inches tall.",
-        "**Sleeve:** about 2.5 to 3.5 inches wide; see [sleeve embroidery](/blog/sleeve-embroidery-guide).",
+        "**Sleeve:** about 2.5 to 3.5 inches wide; see sleeve embroidery.",
         "**Full jacket back:** about 10 to 12 inches wide; see [jacket back size](/blog/jacket-back-embroidery-digitizing-guide)."
       ]
     },

@@ -145,7 +145,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Script fonts take more width per letter than block capitals, so allow fewer characters for script. For names longer than the patch allows, use a first name only, an initial plus last name, or a two-line layout with a smaller second line."
+      "text": "Script fonts take more width per letter than block capitals, so allow fewer characters for script. For names longer than the patch allows, use a first name only, an initial plus last name, or a two-line layout with a smaller second line. To stitch a real signature instead of a font, see [how to digitize handwriting for embroidery](/blog/how-to-digitize-handwriting-signature-embroidery)."
     },
     {
       "type": "h3",
@@ -170,7 +170,7 @@ export const post: BlogPost = {
         "**Script:** vintage workwear look; best with bold, connected strokes.",
         "**Block or sans-serif:** easiest to read for staff and security uniforms.",
         "**Collegiate:** sports and team jackets; see [tackle twill](/blog/what-is-tackle-twill) for larger letters.",
-        "**Chain stitch style:** retro look; see [chain stitch embroidery](/blog/chain-stitch-embroidery-guide)."
+        "**Chain stitch style:** retro look; see chain stitch embroidery."
       ]
     },
     {
@@ -227,7 +227,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Direct embroidery stitches the name straight onto the shirt, which looks clean on polos and is cost-effective for a few pieces. Patches can be made in bulk and applied to any garment later, including jackets that are hard to hoop, and they move easily to a new shirt. See [how to embroider a shirt](/blog/how-to-embroider-a-shirt), [best polo shirts for embroidery](/blog/best-polo-shirts-for-embroidery) and [sleeve embroidery](/blog/sleeve-embroidery-guide)."
+      "text": "Direct embroidery stitches the name straight onto the shirt, which looks clean on polos and is cost-effective for a few pieces. Patches can be made in bulk and applied to any garment later, including jackets that are hard to hoop, and they move easily to a new shirt. See how to embroider a shirt, [best polo shirts for embroidery](/blog/best-polo-shirts-for-embroidery) and sleeve embroidery."
     },
     {
       "type": "h2",

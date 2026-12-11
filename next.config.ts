@@ -133,6 +133,20 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      { source: "/blog/baby-blanket-embroidery-guide", destination: "/blog/best-fonts-for-embroidery", permanent: true },
+      { source: "/blog/baby-blanket-embroidery-guide/", destination: "/blog/best-fonts-for-embroidery", permanent: true },
+      { source: "/blog/how-to-remove-embroidery-from-a-shirt", destination: "/blog", permanent: true },
+      { source: "/blog/how-to-remove-embroidery-from-a-shirt/", destination: "/blog", permanent: true },
+      { source: "/blog/chain-stitch-embroidery-guide", destination: "/blog/satin-stitch-embroidery-guide", permanent: true },
+      { source: "/blog/chain-stitch-embroidery-guide/", destination: "/blog/satin-stitch-embroidery-guide", permanent: true },
+      { source: "/blog/how-to-embroider-a-shirt", destination: "/blog/left-chest-logo-embroidery-digitizing-guide", permanent: true },
+      { source: "/blog/how-to-embroider-a-shirt/", destination: "/blog/left-chest-logo-embroidery-digitizing-guide", permanent: true },
+      { source: "/blog/tote-bag-embroidery-guide", destination: "/blog/embroidery-logo-size-chart", permanent: true },
+      { source: "/blog/tote-bag-embroidery-guide/", destination: "/blog/embroidery-logo-size-chart", permanent: true },
+      { source: "/blog/sleeve-embroidery-guide", destination: "/blog/embroidery-logo-size-chart", permanent: true },
+      { source: "/blog/sleeve-embroidery-guide/", destination: "/blog/embroidery-logo-size-chart", permanent: true },
+      { source: "/blog/denim-jacket-embroidery-guide", destination: "/blog/jacket-back-embroidery-digitizing-guide", permanent: true },
+      { source: "/blog/denim-jacket-embroidery-guide/", destination: "/blog/jacket-back-embroidery-digitizing-guide", permanent: true },
       // Legacy digitizing-file product URLs that Google indexed before those
       // products were hidden from the catalog (see SHOW_DIGITIZING_FILE_PRODUCTS
       // in app/store/catalog.ts). Send them to the store instead of 404ing.

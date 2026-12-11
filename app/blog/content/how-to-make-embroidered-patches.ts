@@ -115,7 +115,7 @@ export const post: BlogPost = {
       "type": "ol",
       "items": [
         "**Base fill or partial fill:** on twill or felt, fill only the areas the design needs; on a free-standing patch, a dense full base becomes the patch fabric. Keep fill density moderate on twill so the blank does not curl.",
-        "**Placement line and tackdown (applique-style patches only):** a running stitch marks where the fabric piece goes, the machine stops, the fabric is laid down, then a running or zig-zag tackdown locks it before trimming.",
+        "**Placement line and tackdown (applique-style patches only):** a running stitch marks where the fabric piece goes, the machine stops, the fabric is laid down, then a running or zig-zag tackdown locks it before trimming. For when fabric pieces beat solid stitching, see [embroidery vs applique](/blog/embroidery-vs-applique).",
         "**Design and lettering:** fills first, satin details and text last, with underlay set for a stable blank rather than a stretchy garment.",
         "**Border:** a satin border about 2.5 to 4 mm wide for small patches and wider on large emblems, with a running-stitch underlay so it sits on the cut edge. For a merrow finish, the file ends with a clean outline instead, and the merrow edge is applied after stitching.",
         "**Formats and sheet:** export DST for commercial machines plus your home format (PES, JEF, EXP), and keep a color-sequence sheet with the stop for fabric placement if there is one."
@@ -173,7 +173,7 @@ export const post: BlogPost = {
       "type": "ol",
       "items": [
         "Draw the design on felt or twill and place it in a hand embroidery hoop.",
-        "Embroider the design using [satin stitch](/blog/satin-stitch-embroidery-guide), fill stitches or [chain stitch](/blog/chain-stitch-embroidery-guide).",
+        "Embroider the design using [satin stitch](/blog/satin-stitch-embroidery-guide), fill stitches or chain stitch.",
         "Remove from the hoop and cut out the patch, leaving about 3 to 5 mm of fabric around the design.",
         "Finish the edge with a dense blanket stitch or whip stitch.",
         "Fuse a piece of felt or fusible web to the back to hide the stitches.",

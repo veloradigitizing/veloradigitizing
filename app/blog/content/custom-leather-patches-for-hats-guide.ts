@@ -58,7 +58,7 @@ export const post: BlogPost = {
   "content": [
     {
       "type": "p",
-      "text": "**To put a leather patch on a hat, heat press an adhesive-backed patch with a curved hat press at about 280 F on top (about 320 F on the lower platen if yours is heated), medium pressure, for 15 to 30 seconds, then let the hat cool before handling.** Pre-press the cap first to remove moisture, cover the patch with a Teflon sheet or silicone pad, and stitch around the edge if the hat will see sweat, rain or work wear. Always start with your patch supplier's settings and test one hat."
+      "text": "**To put a leather patch on a hat, heat press an adhesive-backed patch with a curved hat press at about 280 F on top (about 320 F on the lower platen if yours is heated), medium pressure, for 15 to 30 seconds, then let the hat cool before handling.** Pre-press the cap first to remove moisture, cover the patch with a Teflon sheet or silicone pad, and stitch around the edge if the hat will see sweat, rain or work wear. Always start with your patch supplier's settings and test one hat. To stitch a logo straight onto leather instead of using a patch, see [embroidery on leather](/blog/embroidery-on-leather-guide)."
     },
     {
       "type": "p",

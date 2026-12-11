@@ -39,7 +39,7 @@ export const post: BlogPost = {
     },
     {
       "question": "What sells best for a new embroidery business?",
-      "answer": "Caps, polos, hoodies and workwear for local businesses, teams and schools are steady sellers. Personalized items such as [baby blankets](/blog/baby-blanket-embroidery-guide), towels and tote bags work well online and at markets."
+      "answer": "Caps, polos, hoodies and workwear for local businesses, teams and schools are steady sellers. Personalized items such as baby blankets, towels and tote bags work well online and at markets."
     },
     {
       "question": "How do I price embroidery as a beginner?",

@@ -68,22 +68,22 @@ export const post: BlogPost = {
       "headers": ["Placement", "Typical size", "In mm", "Detailed guide"],
       "rows": [
         ["Chest (shirt, polo)", "3-4 in wide; 3.5 in most common", "75-100 mm", "[Left chest placement chart](/blog/left-chest-logo-embroidery-digitizing-guide)"],
-        ["Full front (center chest)", "8-11 in wide", "200-280 mm", "[How to embroider a shirt](/blog/how-to-embroider-a-shirt)"],
+        ["Full front (center chest)", "8-11 in wide", "200-280 mm", "This guide"],
         ["Hoodie center chest", "6-10 in wide", "150-255 mm", "[Hoodie embroidery guide](/blog/hoodie-embroidery-digitizing-guide)"],
         ["Structured cap front", "Up to about 2.25 in high x 4.5 in wide", "57 x 115 mm", "[Cap digitizing guide](/blog/cap-hat-logo-embroidery-digitizing-guide)"],
         ["Low-profile cap front", "Up to about 2 in high x 4 in wide", "50 x 100 mm", "Cap digitizing guide"],
         ["Cap side", "Up to about 1 in high x 2.5 in wide", "25 x 65 mm", "Cap digitizing guide"],
         ["Cap back (above strap)", "About 1 in high x 2.5-3 in wide", "25 x 65-75 mm", "Cap digitizing guide"],
         ["Beanie cuff", "About 2-2.25 in high x 3-5 in wide", "50-57 x 75-125 mm", "[Beanie embroidery guide](/blog/beanie-embroidery-digitizing-guide)"],
-        ["Upper sleeve", "2.5-3.5 in wide", "65-90 mm", "[Sleeve embroidery guide](/blog/sleeve-embroidery-guide)"],
+        ["Upper sleeve", "2.5-3.5 in wide", "65-90 mm", "This guide"],
         ["Back neck / below collar", "2-3 in wide, up to about 1.5 in tall", "50-75 mm", "This guide, below"],
         ["Upper back yoke", "3-10 in wide, 1-3 in tall", "75-255 mm", "This guide, below"],
         ["Jacket back (adult)", "10-12 in wide", "255-305 mm", "[Jacket back size guide](/blog/jacket-back-embroidery-digitizing-guide)"],
         ["Scrub top chest", "3-4 in wide", "75-100 mm", "This guide, below"],
         ["Bib apron chest", "3.5-5 in wide", "90-125 mm", "This guide, below"],
-        ["Tote bag (standard 15 x 16 in)", "6-8 in wide", "150-200 mm", "[Tote bag embroidery guide](/blog/tote-bag-embroidery-guide)"],
+        ["Tote bag (standard 15 x 16 in)", "6-8 in wide", "150-200 mm", "This guide"],
         ["Towel border or corner", "4-8 in wide", "100-200 mm", "[Towel and fleece guide](/blog/embroidery-on-towels-and-fleece-knockdown-stitch-guide)"],
-        ["Baby blanket name", "4-8 in wide", "100-200 mm", "[Baby blanket guide](/blog/baby-blanket-embroidery-guide)"]
+        ["Baby blanket name", "4-8 in wide", "100-200 mm", "This guide"]
       ]
     },
     {

@@ -192,7 +192,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Send your artwork, finished size and whether you need true chenille (moss and chain) or a faux chenille felt applique file for a standard machine. Our [custom patch digitizing service](/patches) covers chenille, felt and embroidered patches, and large designs can be combined with [jacket back embroidery](/blog/jacket-back-embroidery-digitizing-guide). For sewn fabric numbers, read [what is tackle twill](/blog/what-is-tackle-twill), and for looped outline lettering see [chain stitch embroidery](/blog/chain-stitch-embroidery-guide). [Contact us](/contact) for a quote."
+      "text": "Send your artwork, finished size and whether you need true chenille (moss and chain) or a faux chenille felt applique file for a standard machine. Our [custom patch digitizing service](/patches) covers chenille, felt and embroidered patches, and large designs can be combined with [jacket back embroidery](/blog/jacket-back-embroidery-digitizing-guide). For sewn fabric numbers, read [what is tackle twill](/blog/what-is-tackle-twill), and for looped outline lettering see chain stitch embroidery. [Contact us](/contact) for a quote."
     }
   ]
 };

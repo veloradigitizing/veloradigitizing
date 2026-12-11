@@ -64,7 +64,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "Below is each type in detail, plus leather and chenille patches, border choices and a side-by-side comparison to help you choose."
+      "text": "Below is each type in detail, plus leather and chenille patches, border choices and a side-by-side comparison to help you choose. For how varsity letters are built, see our [chenille patch digitizing guide](/blog/chenille-and-varsity-jacket-patch-digitizing-guide)."
     },
     {
       "type": "h2",

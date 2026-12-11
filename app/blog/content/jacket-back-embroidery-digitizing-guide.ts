@@ -184,7 +184,7 @@ export const post: BlogPost = {
     },
     {
       "type": "p",
-      "text": "See examples in our [jacket back digitizing portfolio](/portfolio?category=jacket-back), and for specific jackets read [custom denim jacket embroidery](/blog/denim-jacket-embroidery-guide). Ready to order? [Send your artwork](/contact) with the finished size and jacket fabric, or start at our [embroidery digitizing services](/services) page."
+      "text": "See examples in our [jacket back digitizing portfolio](/portfolio?category=jacket-back), and for specific jackets read custom denim jacket embroidery. Ready to order? [Send your artwork](/contact) with the finished size and jacket fabric, or start at our [embroidery digitizing services](/services) page."
     }
   ]
 };

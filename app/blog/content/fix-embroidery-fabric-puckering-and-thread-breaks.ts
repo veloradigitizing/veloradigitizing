@@ -193,7 +193,7 @@ export const post: BlogPost = {
         "Trim excess cutaway close to the design, leaving about 1/4 inch, so the backing edge does not add stiffness around it.",
         "Lay the design face down on a thick towel and steam from the back. Do not press hard; let the steam relax the fabric.",
         "Let it cool flat before moving it.",
-        "If ripples remain, the fabric was stretched or the design is too dense. The only full fix is to unpick and restitch, so fix the cause before the next garment. Our guide on [how to remove embroidery](/blog/how-to-remove-embroidery-from-a-shirt) covers unpicking safely."
+        "If ripples remain, the fabric was stretched or the design is too dense. The only full fix is to unpick and restitch, so fix the cause before the next garment. Our guide on how to remove embroidery covers unpicking safely."
       ]
     },
     {
