@@ -122,7 +122,7 @@ const VALUE_PROPOSITIONS: { icon: IconName; title: string; desc: string }[] = [
   {
     icon: "smile",
     title: "Manual Punching by Experts",
-    desc: "Every node and stitch path is set by hand in industrial software by senior digitizers with 12+ years of experience — zero auto-tracing.",
+    desc: "Every node and stitch path is set by hand in industrial software by senior digitizers with 10+ years of experience — zero auto-tracing.",
   },
   {
     icon: "badge-check",

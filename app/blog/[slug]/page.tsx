@@ -240,7 +240,7 @@ export default async function BlogPostPage({ params }: Props) {
         author: {
           "@type": "Organization",
           name: "Velora Digitizing",
-          url: BASE_URL,
+          url: `${BASE_URL}/about`,
         },
         publisher: {
           "@type": "Organization",
@@ -456,9 +456,17 @@ export default async function BlogPostPage({ params }: Props) {
                 <p className="mt-2 text-sm leading-relaxed text-navy-950/70">
                   This guide is written and reviewed by the digitizers at Velora Digitizing, who prepare embroidery files for caps, jackets, patches, and left chest logos every day. The advice here comes from the same stitch-path, underlay, and fabric choices we make on client orders.
                 </p>
+                <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-navy-950/70">
+                  <li>10+ years of manual digitizing</li>
+                  <li>3,200+ projects delivered</li>
+                  <li>Every file hand-digitized, never auto-traced</li>
+                </ul>
                 <div className="mt-3 flex items-center gap-3 text-xs font-semibold text-brand-600">
                   <Link href="/about" className="hover:underline flex items-center gap-1">
                     About Velora Digitizing <span aria-hidden>&rarr;</span>
+                  </Link>
+                  <Link href="/portfolio" className="hover:underline flex items-center gap-1">
+                    See our work <span aria-hidden>&rarr;</span>
                   </Link>
                 </div>
               </div>
