@@ -147,7 +147,7 @@ const SERVICE_GUIDES: ServiceGuide[] = [
     name: "Vector art conversion",
     href: "/vector-art",
     icon: "pen-tool",
-    image: "/images/vector-art/messi-football-sports-vector-art-conversion-dst.webp",
+    image: "/images/vector-art/football-player-vector-art-conversion-dst.webp",
     placement: "Artwork for screen printing, vinyl cutting, DTF and laser work",
     chooseWhen:
       "You have a blurry JPG or PNG and need clean, scalable artwork. Vector conversion is also the cleanest starting point when the same logo will later be digitized.",

@@ -38,7 +38,7 @@ export const TIGER_SNAKE_PRODUCT = {
   categoryLabel: "Jacket Back",
   image: "/images/jacket-back-design/tiger-snake-jacket-back-embroidery.jpeg",
   formats: ["DST", "PES", "EXP", "JEF", "VP3"],
-  description: "Jacket back embroidery design featuring a tiger and snake over a red sunburst, with Superdry and Los Angeles lettering.",
+  description: "Jacket back embroidery design featuring a tiger and snake over a red sunburst, with Los Angeles lettering.",
   kind: "product" as const,
 };
 

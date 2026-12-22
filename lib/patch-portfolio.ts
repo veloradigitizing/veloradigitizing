@@ -139,10 +139,10 @@ const PATCH_SAMPLES = [
     "image": "/images/twill-patch/red-moon-warrior-emblem-twill-patch.webp"
   },
   {
-    "title": "Pink Panther Character Twill Patch",
+    "title": "Pink Cartoon Character Twill Patch",
     "tag": "Twill Patch",
     "category": "twill-patches",
-    "image": "/images/twill-patch/pink-panther-character-twill-patch.webp"
+    "image": "/images/twill-patch/pink-cartoon-character-twill-patch.webp"
   },
   {
     "title": "Classical Sculpture Portrait Twill Patch",
@@ -163,10 +163,10 @@ const PATCH_SAMPLES = [
     "image": "/images/twill-patch/muscular-character-swoosh-twill-patch.webp"
   },
   {
-    "title": "Superman Shield Twill Patch",
+    "title": "Red Yellow Shield Twill Patch",
     "tag": "Twill Patch",
     "category": "twill-patches",
-    "image": "/images/twill-patch/superman-shield-twill-patch.webp"
+    "image": "/images/twill-patch/red-yellow-shield-twill-patch.webp"
   },
   {
     "title": "Red Flame Design Twill Patch",
@@ -211,10 +211,10 @@ const PATCH_SAMPLES = [
     "image": "/images/twill-patch/blue-cat-suit-character-twill-patch.webp"
   },
   {
-    "title": "Spongebob And Patrick Twill Patch",
+    "title": "Cartoon Duo Twill Patch",
     "tag": "Twill Patch",
     "category": "twill-patches",
-    "image": "/images/twill-patch/spongebob-and-patrick-twill-patch.webp"
+    "image": "/images/twill-patch/cartoon-duo-twill-patch.webp"
   },
   {
     "title": "Broncos Script Lettering Twill Patch",

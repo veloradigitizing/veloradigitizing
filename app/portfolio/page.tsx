@@ -36,6 +36,11 @@ export default function PortfolioPage() {
       />
 
       <PortfolioGallery />
+      <p className="mx-auto max-w-4xl px-5 pb-10 text-center text-xs leading-relaxed text-slate-500 lg:px-10">
+        Some designs shown are customer-supplied artwork, displayed only as examples of our digitizing work. All
+        trademarks, logos and characters belong to their respective owners, and Velora Digitizing is not affiliated
+        with or endorsed by them. We digitize only artwork that our customers confirm they have the right to use.
+      </p>
       <HomeStats />
       <WhyChooseUs eyebrow="Why Choose Velora" title="The Velora Difference" items={WHY_CHOOSE_ITEMS} columns={4} />
       <FAQ items={PORTFOLIO_FAQS} title="Portfolio - Frequently Asked Questions" subtitle="Questions about our portfolio, samples, and previous work." />

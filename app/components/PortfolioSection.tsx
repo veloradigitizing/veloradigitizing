@@ -89,7 +89,7 @@ const ARCHIVED_ITEMS = [
     id: "vector-art",
     category: "vector-art",
     title: "Vector Artwork",
-    image: "/images/vector-art/goku-anime-character-vector-art-conversion-dst.webp",
+    image: "/images/vector-art/anime-character-vector-art-conversion-dst.webp",
     count: 8,
     slug: "/portfolio?category=vector-art",
   },

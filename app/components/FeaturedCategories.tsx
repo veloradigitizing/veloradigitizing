@@ -69,7 +69,7 @@ const FEATURED_CATEGORIES = [
     id: 10,
     name: "VECTOR ART",
     subtitle: "Vector Tracing",
-    image: "/images/vector-art/goku-anime-character-vector-art-conversion-dst.webp",
+    image: "/images/vector-art/anime-character-vector-art-conversion-dst.webp",
     href: "/vector-art",
   },
 ];
