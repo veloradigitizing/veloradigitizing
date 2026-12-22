@@ -535,12 +535,6 @@ const ARCHIVED_PORTFOLIO_ITEMS: PortfolioItem[] = [
     price: product.price,
   })),
   {
-    title: "Leather Bomber Logo",
-    tag: "Bomber Jacket",
-    category: "jacket-back",
-    image: "/images/jacket-back-design/leather-bomber-jacket-back-logo-digitizing.webp",
-  },
-  {
     title: "Premium Jacket Embroidery",
     tag: "Premium Quality",
     category: "jacket-back",

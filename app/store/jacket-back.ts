@@ -116,13 +116,6 @@ const RAW_JACKET_BACK: Array<Omit<Product, "slug" | "formats">> = [
     description: "High detail jacket back digitizing. Perfect for denim, leather, and varsity jackets.",
   },
   {
-    title: "Leather Bomber Jacket Back Logo Digitizing",
-    price: 20,
-    category: "jacket-back",
-    image: "/images/jacket-back-design/leather-bomber-jacket-back-logo-digitizing.webp",
-    description: "High detail jacket back digitizing. Perfect for denim, leather, and varsity jackets.",
-  },
-  {
     title: "Premium Jacket Back Embroidery Digitizing PES",
     price: 22,
     category: "jacket-back",
