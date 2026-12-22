@@ -404,12 +404,6 @@ const ARCHIVED_PORTFOLIO_ITEMS: PortfolioItem[] = [
     image: "/images/cap-logo/con-am-crest-brown-trucker-cap-embroidery.webp",
   },
   {
-    title: "Cap Logo Design 02",
-    tag: "Custom Logo",
-    category: "cap-logo",
-    image: "/images/cap-logo/custom-headwear-cap-logo-embroidery-digitizing-dst.webp",
-  },
-  {
     title: "Cap Logo Design 03",
     tag: "Embroidery",
     category: "cap-logo",

@@ -27,7 +27,7 @@ const FEATURED_CATEGORIES = [
     id: 3,
     name: "CAP LOGO",
     subtitle: "Cap Logo Digitizing",
-    image: "/images/cap-logo/custom-headwear-cap-logo-embroidery-digitizing-dst.webp",
+    image: "/images/cap-logo/lion-may-gold-script-maroon-cap-embroidery.webp",
     href: "/services/cap-logo-digitizing",
   },
   {

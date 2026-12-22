@@ -33,7 +33,7 @@ const ARCHIVED_ITEMS = [
     id: "cap-logo",
     category: "cap-logo",
     title: "Cap / Hat Logos",
-    image: "/images/cap-logo/custom-headwear-cap-logo-embroidery-digitizing-dst.webp",
+    image: "/images/cap-logo/lion-may-gold-script-maroon-cap-embroidery.webp",
     count: 55,
     slug: "/portfolio?category=cap-logo",
   },

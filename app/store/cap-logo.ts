@@ -52,13 +52,6 @@ const RAW_CAP_LOGO: Array<Omit<Product, "slug" | "formats">> = [
     description: "Patch-style hat emblem digitized with a satin border so it can be sewn as a cut patch or stitched directly onto the cap front.",
   },
   {
-    title: "Custom Headwear Cap Logo Embroidery Digitizing DST",
-    price: 7.00,
-    category: "cap-logo",
-    image: "/images/cap-logo/custom-headwear-cap-logo-embroidery-digitizing-dst.webp",
-    description: "Custom cap logo delivered as a DST-first file for commercial Tajima and Barudan cap frames, with all home formats included.",
-  },
-  {
     title: "Flat Embroidery Cap Logo Digitizing",
     price: 7.00,
     category: "cap-logo",
