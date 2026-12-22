@@ -627,6 +627,66 @@ const ARCHIVED_PORTFOLIO_ITEMS: PortfolioItem[] = [
 
   // === LEFT CHEST LOGO (from /images/left-chest-logo/) ===
   {
+    title: "Artesia Bulldogs Script",
+    tag: "Script Lettering",
+    category: "left-chest",
+    image: "/images/left-chest-logo/artesia-bulldogs-script-green-tshirt-left-chest-embroidery.webp",
+  },
+  {
+    title: "ERI Gaming Shield",
+    tag: "Tone-on-Tone",
+    category: "left-chest",
+    image: "/images/left-chest-logo/eri-gaming-shield-green-tshirt-left-chest-embroidery.webp",
+  },
+  {
+    title: "Emaús Cross & Flag",
+    tag: "Church Logo",
+    category: "left-chest",
+    image: "/images/left-chest-logo/emaus-cross-flag-green-tshirt-left-chest-embroidery.webp",
+  },
+  {
+    title: "Rancho Diesel Masters",
+    tag: "Detailed Emblem",
+    category: "left-chest",
+    image: "/images/left-chest-logo/rancho-diesel-masters-skull-white-tshirt-left-chest-embroidery.webp",
+  },
+  {
+    title: "Rancho Renteria Crest",
+    tag: "Ranch Crest",
+    category: "left-chest",
+    image: "/images/left-chest-logo/rancho-renteria-horseshoe-crest-white-tshirt-left-chest-embroidery.webp",
+  },
+  {
+    title: "OH Bulldog Varsity Logo",
+    tag: "School Logo",
+    category: "left-chest",
+    image: "/images/left-chest-logo/oh-bulldog-varsity-white-tshirt-left-chest-embroidery.webp",
+  },
+  {
+    title: "Santaana United Shield",
+    tag: "Club Badge",
+    category: "left-chest",
+    image: "/images/left-chest-logo/santaana-united-shield-black-tshirt-left-chest-embroidery.webp",
+  },
+  {
+    title: "Golden Delight Badge",
+    tag: "Business Logo",
+    category: "left-chest",
+    image: "/images/left-chest-logo/golden-delight-hexagon-black-tshirt-left-chest-embroidery.webp",
+  },
+  {
+    title: "Automoción Top Secret",
+    tag: "Business Logo",
+    category: "left-chest",
+    image: "/images/left-chest-logo/automocion-top-secret-black-tshirt-left-chest-embroidery.webp",
+  },
+  {
+    title: "Medical Caduceus Logo",
+    tag: "Healthcare Logo",
+    category: "left-chest",
+    image: "/images/left-chest-logo/medical-caduceus-stethoscope-black-tshirt-left-chest-embroidery.webp",
+  },
+  {
     title: "Corporate Left Chest",
     tag: "Corporate Logo",
     category: "left-chest",
