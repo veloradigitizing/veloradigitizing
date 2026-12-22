@@ -146,6 +146,36 @@ const ARCHIVED_PORTFOLIO_ITEMS: PortfolioItem[] = [
 
   // === CAP LOGO (from /images/cap-logo/) ===
   {
+    title: "Patchwork Letters Cap",
+    tag: "3D Puff & Side Patch",
+    category: "cap-logo",
+    image: "/images/cap-logo/patchwork-letters-cream-green-cap-embroidery.webp",
+  },
+  {
+    title: "Script W Cream Cap",
+    tag: "3D Raised Script",
+    category: "cap-logo",
+    image: "/images/cap-logo/script-w-cream-blue-cap-embroidery.webp",
+  },
+  {
+    title: "Green Mascot Crest Cap",
+    tag: "Sports Crest",
+    category: "cap-logo",
+    image: "/images/cap-logo/green-mascot-crest-cap-embroidery.webp",
+  },
+  {
+    title: "Green Gold City Script Cap",
+    tag: "Script & Side Patch",
+    category: "cap-logo",
+    image: "/images/cap-logo/green-gold-city-script-cap-embroidery.webp",
+  },
+  {
+    title: "Orange Circle Crest Cap",
+    tag: "Circle Crest",
+    category: "cap-logo",
+    image: "/images/cap-logo/orange-circle-crest-cap-embroidery.webp",
+  },
+  {
     title: "Pecuaria Culture Farm",
     tag: "Ranch Trucker & Side Mesh",
     category: "cap-logo",
@@ -626,6 +656,30 @@ const ARCHIVED_PORTFOLIO_ITEMS: PortfolioItem[] = [
   },
 
   // === LEFT CHEST LOGO (from /images/left-chest-logo/) ===
+  {
+    title: "Eagle Head Logo",
+    tag: "Sports Mascot",
+    category: "left-chest",
+    image: "/images/left-chest-logo/eagle-head-green-tshirt-left-chest-embroidery.webp",
+  },
+  {
+    title: "Round Tools Badge",
+    tag: "Business Badge",
+    category: "left-chest",
+    image: "/images/left-chest-logo/round-tools-badge-green-tshirt-left-chest-embroidery.webp",
+  },
+  {
+    title: "Sneaker Spray Can Graffiti",
+    tag: "Detailed Artwork",
+    category: "left-chest",
+    image: "/images/left-chest-logo/sneaker-spray-can-graffiti-white-tshirt-left-chest-embroidery.webp",
+  },
+  {
+    title: "Orange Tour Lettering",
+    tag: "Bold Lettering",
+    category: "left-chest",
+    image: "/images/left-chest-logo/orange-tour-lettering-black-tshirt-left-chest-embroidery.webp",
+  },
   {
     title: "Artesia Bulldogs Script",
     tag: "Script Lettering",
